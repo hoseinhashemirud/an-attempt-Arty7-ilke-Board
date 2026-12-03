@@ -1,0 +1,18 @@
+.SIT8008BI-73-XXS-12.000000G :1 ;Oscillator MEMS 12MHz +/-50ppm (Stability) 15pF HCMOS/LVCMOS 55% 2.5V/3.3V Medical 4-Pin QFN SMD T/R
+SIT8008BI73XXS12000000G
+*STM Y
+*NGS
+*PLB 1="OE/'ST'/NC" 2="GND" 3="OUT" 4="VDD"
+*MXP 4
+*DFN SIT8008BI-73-XXS-12.000000G
+~!Manufacturer_Name (SiTime)
+~!Manufacturer_Part_Number (SIT8008BI-73-XXS-12.000000G)
+~!Mouser Part Number (788-8008BI73XXS120G)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/SiTime/SIT8008BI-73-XXS-12000000G?qs=dMZC7um9hO%2FFidy35EfUvw%3D%3D)
+~!Arrow Part Number (SIT8008BI-73-XXS-12.000000G)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/sit8008bi-73-xxs-12-000000g/sitime.html?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.sitime.com/datasheet/SiT8008)
+~!Height (0.8mm)
+~!3D_Model (SIT8008BI-73-XXS-12.000000G)
+SIT8008BI-73-XXS-12.000000G
+1.1!U 2.1!U 3.1!U 4.1!U 

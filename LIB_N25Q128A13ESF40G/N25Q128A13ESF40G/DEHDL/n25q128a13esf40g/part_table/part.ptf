@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'N25Q128A13ESF40G'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Micron", "N25Q128A13ESF40G" (!) = "", "SOIC127P1032X265-16N", "Small Outline Packages", "340-182273", "https://www.mouser.co.uk/ProductDetail/Micron/N25Q128A13ESF40G?qs=taEdVNyAfdFcj%2FsvNOUANA%3D%3D", "", "", "NOR Flash SERIAL NOR SLC 32MX4 SOIC", "https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_128mb_3v_65nm.pdf", "2.65 mm"
+END_PART
+
+END.

@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "XILINXSCHEM") (type "KiCad") (uri "${KIPRJMOD}/XILINXSCHEM.pretty") (options "") (descr ""))
+	(lib (name "XILINXSCHEM") (type "KiCad") (uri "${KIPRJMOD}/XILINXSCHEM.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/XILINXSCHEM/Library.pretty") (options "") (descr ""))
+)

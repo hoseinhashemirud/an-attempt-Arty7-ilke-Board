@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "N25Q128A13ESF40G"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2023-02-20-10:34:38)
+    (mountForm default
+        (footprintRef "SOIC127P1032X265-16N")
+        (spec "System")
+    )
+)

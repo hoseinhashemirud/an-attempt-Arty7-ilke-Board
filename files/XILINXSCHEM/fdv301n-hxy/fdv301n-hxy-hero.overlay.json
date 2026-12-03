@@ -1,0 +1,150 @@
+{
+  "spec": "adom-hero 1.4",
+  "mpn": "FDV301N-HXY",
+  "kind": "component + footprint reference art",
+  "board_use": false,
+  "plane_z_mm": -0.02,
+  "units": "metre",
+  "upAxis": "Z",
+  "layers": {
+    "pad_outlines": {
+      "material": "Footprint pads - teal dashed outlines - 50 percent opacity",
+      "rgba": [
+        0.0,
+        0.902,
+        0.863,
+        0.5
+      ],
+      "pads": 3,
+      "span_mm": 3.35,
+      "dash_mm": 0.12,
+      "gap_mm": 0.072,
+      "pad_stroke_mm": 0.03
+    },
+    "silkscreen": {
+      "material": "Silkscreen reference lines - 30 percent opacity",
+      "rgba": [
+        0.92,
+        0.96,
+        1.0,
+        0.3
+      ],
+      "footprint_items": 8,
+      "pin1": {
+        "source": "footprint silkscreen",
+        "pad": "1"
+      }
+    },
+    "signal_names": {
+      "material": "Signal names - 50 percent opacity",
+      "rgba": [
+        0.92,
+        0.96,
+        1.0,
+        0.5
+      ],
+      "font": "DejaVu Sans Mono",
+      "labels": 3,
+      "sides": "top + mirrored underside (single-sided)",
+      "fallback_to_pad_number": 0
+    }
+  },
+  "align": {
+    "ok": true,
+    "centre_offset_mm": 0.0,
+    "tolerance_mm": 0.268,
+    "orientation_flipped": false,
+    "contacts_bbox_mm": [
+      -1.25,
+      1.25,
+      -1.15,
+      1.15
+    ],
+    "pads_bbox_mm": [
+      -1.675,
+      1.675,
+      -1.25,
+      1.25
+    ],
+    "seating_z_mm": 0.0
+  },
+  "sources": {
+    "glb": "fdv301n-hxy-etched.glb",
+    "glb_sha256": "a7ca29849a705d884d58aa146cec571aa054f78279562029c9fd1b2cd103d09a",
+    "footprint": "fdv301n-hxy.kicad_mod",
+    "footprint_sha256": "d70f013a37023296292d5e78864f3e746b0e43d58c5d487c9f6437c95b85c7cb",
+    "pins": "page.json component.pins",
+    "pins_sha256": "cc154cde382e5950f9a782630967c035564cf4a35081fa879a14b81ed6552cf5"
+  },
+  "generator": "adom-wiki 1.7.73 (component_hero)",
+  "labels": [
+    {
+      "pad": "1",
+      "text": "G",
+      "x": -1.825,
+      "y": -0.95,
+      "align": "right",
+      "vertical": false,
+      "h": 0.6
+    },
+    {
+      "pad": "2",
+      "text": "S",
+      "x": -1.825,
+      "y": 0.95,
+      "align": "right",
+      "vertical": false,
+      "h": 0.6
+    },
+    {
+      "pad": "3",
+      "text": "D",
+      "x": 1.825,
+      "y": 0.0,
+      "align": "left",
+      "vertical": false,
+      "h": 0.6
+    }
+  ],
+  "pads": [
+    {
+      "number": "1",
+      "shape": "roundrect",
+      "center_mm": [
+        -0.9375,
+        -0.95
+      ],
+      "size_mm": [
+        1.475,
+        0.6
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "2",
+      "shape": "roundrect",
+      "center_mm": [
+        -0.9375,
+        0.95
+      ],
+      "size_mm": [
+        1.475,
+        0.6
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "3",
+      "shape": "roundrect",
+      "center_mm": [
+        0.9375,
+        0.0
+      ],
+      "size_mm": [
+        1.475,
+        0.6
+      ],
+      "rot": 0.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP N25Q128A13ESF40G
+D NOR Flash SERIAL NOR SLC 32MX4 SOIC
+K
+F https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_128mb_3v_65nm.pdf
+$ENDCMP
+#
+#End Doc Library

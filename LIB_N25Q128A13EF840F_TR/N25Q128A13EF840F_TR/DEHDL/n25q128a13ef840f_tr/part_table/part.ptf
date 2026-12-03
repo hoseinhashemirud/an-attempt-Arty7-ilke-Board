@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'N25Q128A13EF840F_TR'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Micron", "N25Q128A13EF840F TR" (!) = "", "SON127P800X600X85-9N-D", "Small Outline No-lead", "N/A", "https://www.mouser.co.uk/ProductDetail/Micron/N25Q128A13EF840F-TR?qs=Zz7%252BYVVL6bH48Zd2h6DgeQ%3D%3D", "", "", "Micron", "https://datasheet.datasheetarchive.com/originals/distributors/DKDS41/DSANUWW0026774.pdf", "0.85 mm"
+END_PART
+
+END.

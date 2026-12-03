@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "SIT8008BI73XXS12000000G"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "SIT8008BI73XXS12000000G")
+        (spec "default")
+    )
+)

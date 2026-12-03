@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'FDV301N'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "onsemi", "FDV301N" (!) = "", "SOT96P237X111-3N", "SOT23 (3-Pin)", "512-FDV301N", "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FDV301N?qs=HK%252BeIG1iaahv7gPT5tsFJQ%3D%3D", "FDV301N", "https://www.arrow.com/en/products/fdv301n/on-semiconductor.html?utm_currency=USD&region=europe", "RDS(ON) = 5  @ VGS= 2.7 V;  25 V, 0.22 A continuous, 0.5 A Peak. ; RDS(ON) = 4  @ VGS= 4.5 VGS(th) < 1.06; Gate-Source Zener for ESD ruggedness. >6kV Human Body Model; Replace multiple NPN digital transistors with one DMOS FET", "https://www.onsemi.com/pub/Collateral/FDV301N-D.PDF", "1.11 mm"
+END_PART
+
+END.

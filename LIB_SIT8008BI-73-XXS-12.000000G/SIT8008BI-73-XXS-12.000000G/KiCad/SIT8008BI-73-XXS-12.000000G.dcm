@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SIT8008BI-73-XXS-12.000000G
+D Oscillator MEMS 12MHz +/-50ppm (Stability) 15pF HCMOS/LVCMOS 55% 2.5V/3.3V Medical 4-Pin QFN SMD T/R
+K
+F https://www.sitime.com/datasheet/SiT8008
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,118 @@
+
+(EDIF
+  (rename &SIT8008BI_73_XXS_12_000000G "SIT8008BI_73_XXS_12_000000G")
+  (EDIFVersion 2 0 0)
+  (EDIFLevel 0)
+  (keywordMap (keywordLevel 0))
+  (status
+    (written
+      (timestamp 2026 11 18 08 59 50)
+      (dataOrigin "2344571/2223954/2.50/4/4/Crystal or Oscillator")
+      (program "SamacSys ECAD Model SIT8008BI_73_XXS_12_000000G"
+        (version "1.2"))))
+  (library
+  (rename &SIT8008BI_73_XXS_12_000000G "SIT8008BI_73_XXS_12_000000G")
+    (EDIFLevel 0)
+    (technology
+      (numberDefinition (scale 1 (e 254 -6) (unit DISTANCE)))
+      (userData GRIDRESOLUTION (integer 50 50))
+      (figureGroup DEFAULT (pathWidth 10) (textHeight 100))
+      (figureGroup PROPERTY (pathWidth 10) (textHeight 90))
+      (figureGroup PINNUMBER (pathWidth 10) (textHeight 90))
+      (figureGroup PINNAME (pathWidth 10) (textHeight 90))
+      (figureGroup COMMENT (pathWidth 10) (textHeight 90))
+      (figureGroup PIN (pathWidth 10) (textHeight 90))
+      (figureGroup GRAPHIC (pathWidth 10) (textHeight 100))
+    )
+    (cell
+      (rename &SIT8008BI_73_XXS_12_000000G "SIT8008BI_73_XXS_12_000000G")
+      (cellType GENERIC)
+      (view
+        (rename NORMAL "Normal")
+        (viewType SCHEMATIC)
+        (interface
+          (designator "Y")
+          (property (rename PACKAGENAME "PackageName") (string "SIT8008BI_73_XXS_12_000000G"))
+          (property (rename ISHETEROGENEOUS "IsHeterogeneous") (string "False"))
+          (property (rename DEVICESINVIEW "DevicesInView") (string "1"))
+          (property (rename DEVICESINPACKAGE "DevicesInPackage") (string "1"))
+          (property (rename DEVICEDESIGNATOR "DeviceDesignator") (string "A"))
+          (property (rename DEVICENUMBERING "DeviceNumbering") (string "Alpha"))
+          (property (rename PCB_32_FOOTPRINT "PCB Footprint") (string "SIT8008BI73XXS12000000G"))
+          (property (rename &Manufacturer_Name "Manufacturer_Name") (string "SiTime"))
+          (property (rename &Manufacturer_Part_Number "Manufacturer_Part_Number") (string "SIT8008BI-73-XXS-12.000000G"))
+          (property (rename &Mouser_Part_Number "Mouser Part Number") (string "788-8008BI73XXS120G"))
+          (property (rename &Mouser_Price_Stock "Mouser Price/Stock") (string "https://www.mouser.co.uk/ProductDetail/SiTime/SIT8008BI-73-XXS-12000000G?qs=dMZC7um9hO%2FFidy35EfUvw%3D%3D"))
+          (property (rename &Arrow_Part_Number "Arrow Part Number") (string "SIT8008BI-73-XXS-12.000000G"))
+          (property (rename &Arrow_Price_Stock "Arrow Price/Stock") (string "https://www.arrow.com/en/products/sit8008bi-73-xxs-12-000000g/sitime.html?utm_currency=USD&region=nac"))
+          (property (rename &Description "Description") (string "Oscillator MEMS 12MHz +/-50ppm (Stability) 15pF HCMOS/LVCMOS 55percent 2.5V/3.3V Medical 4-Pin QFN SMD T/R"))
+          (property (rename &Datasheet_Link "Datasheet Link") (string "https://www.sitime.com/datasheet/SiT8008"))
+          (property (rename &Height "Height") (string "0.8 mm"))
+          (property (rename &_60__32_VALUE_32__62_ "Value") (string "SIT8008BI_73_XXS_12_000000G"))
+          (property (rename VALUE "Value") (string "Value"))
+          (port
+            (rename &OE__ST_NC "OE_S\T\_NC")
+            (designator "1")
+            (property (rename ORDER "Order") (string "0") (owner "OrCAD"))
+          )
+          (port
+            (rename &GND "GND")
+            (designator "2")
+            (property (rename ORDER "Order") (string "1") (owner "OrCAD"))
+          )
+          (port
+            (rename &OUT "OUT")
+            (designator "3")
+            (property (rename ORDER "Order") (string "2") (owner "OrCAD"))
+          )
+          (port
+            (rename &VDD "VDD")
+            (designator "4")
+            (property (rename ORDER "Order") (string "3") (owner "OrCAD"))
+          )
+          (symbol
+            (portImplementation
+              (name &OE__ST_NC (display PINNAME))
+              (keywordDisplay DESIGNATOR (display PINNUMBER))
+              (figure PIN (path (pointList (pt -200 -200) (pt 0 -200))))
+              (connectLocation (figure GRAPHIC (dot (pt -200 -200))))
+            )
+            (portImplementation
+              (name &GND (display PINNAME))
+              (keywordDisplay DESIGNATOR (display PINNUMBER))
+              (figure PIN (path (pointList (pt 900 -200) (pt 1100 -200))))
+              (connectLocation (figure GRAPHIC (dot (pt 1100 -200))))
+            )
+            (portImplementation
+              (name &OUT (display PINNAME))
+              (keywordDisplay DESIGNATOR (display PINNUMBER))
+              (figure PIN (path (pointList (pt 900 -100) (pt 1100 -100))))
+              (connectLocation (figure GRAPHIC (dot (pt 1100 -100))))
+            )
+            (portImplementation
+              (name &VDD (display PINNAME))
+              (keywordDisplay DESIGNATOR (display PINNUMBER))
+              (figure PIN (path (pointList (pt -200 -100) (pt 0 -100))))
+              (connectLocation (figure GRAPHIC (dot (pt -200 -100))))
+            )
+            (figure GRAPHIC
+              (figureGroupOverride GRAPHIC
+                (pathWidth 10))
+              (path
+                (pointList
+                  (pt 0 0)
+                  (pt 900 0)
+                  (pt 900 -300)
+                  (pt 0 -300)
+                  (pt 0 0)
+                )
+              )
+            )
+            (keywordDisplay DESIGNATOR (display PROPERTY (justify LOWERLEFT) (orientation R0) (origin (pt 950 130))))
+            (propertyDisplay &_60__32_VALUE_32__62_ (display PROPERTY (justify LOWERLEFT) (orientation R0) (origin (pt 950 30))))
+          )
+        )
+      )
+    )
+  )
+)

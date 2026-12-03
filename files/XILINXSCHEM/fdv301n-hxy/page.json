@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "type": "component",
+  "slug": "fdv301n-hxy",
+  "title": "FDV301N-HXY",
+  "brief": "HXY MOSFET MOSFETs, SOT-23. Pinout cross-checked by two models against the datasheet, KiCad symbol/footprint/3D.",
+  "version": "0.1.0",
+  "license": "CC-BY-SA-4.0",
+  "tags": [
+    "component",
+    "transistors-thyristors",
+    "fdv301n-hxy",
+    "factory-2.0.0",
+    "extractor-text"
+  ],
+  "component": {
+    "mpn": "FDV301N-HXY",
+    "manufacturer": "HXY MOSFET",
+    "package": "SOT-23",
+    "pin_count": 3,
+    "category": "Transistors/Thyristors",
+    "subcategory": "MOSFETs",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8758121843959959552",
+    "parts": {
+      "symbol": "fdv301n-hxy.kicad_sym",
+      "footprint": "fdv301n-hxy.kicad_mod",
+      "model_3d": "fdv301n-hxy-hero.glb",
+      "model_3d_plain": "fdv301n-hxy-etched.glb",
+      "model_3d_step": "fdv301n-hxy-etched.step",
+      "model_3d_step_plain": "fdv301n-hxy.step",
+      "lbr": "fdv301n-hxy.lbr"
+    },
+    "distributor_links": {
+      "lcsc": "C22366936"
+    },
+    "distributor_check": {
+      "checked_at": "2026-10-17T12:33:21Z",
+      "source": "Component Ocean /api/assign-pns",
+      "digikey": {
+        "pn": null,
+        "status": "quota"
+      },
+      "mouser": {
+        "pn": null,
+        "status": "quota"
+      }
+    },
+    "pins": [
+      {
+        "number": "1",
+        "name": "G",
+        "type": "input",
+        "description": "Gate; gate-source voltage limit is ±20V, ESD rated HBM ≥2000V, and the device is specified with VGS(th) of 0.8V min to 1.5V max at VDS=3V, ID=100µA."
+      },
+      {
+        "number": "2",
+        "name": "S",
+        "type": "passive",
+        "description": "Source terminal of the N-channel MOSFET, with drain-source voltage rating of 30V."
+      },
+      {
+        "number": "3",
+        "name": "D",
+        "type": "passive",
+        "description": "Drain terminal on the single-lead side of the package; VDS max 30V, continuous drain current 0.1A at TA=25℃ and 0.65A pulsed."
+      }
+    ],
+    "provenance": {
+      "extractor": "extract_pins 0.3",
+      "factory_chain": {
+        "factory": "2.0.0",
+        "extractor": "extract_pins 0.3",
+        "primary_model": "claude-sonnet-5-5",
+        "primary_mode": "text+vision",
+        "consensus_model": "claude-opus-5-5",
+        "consensus": "agreed",
+        "guards": "pin_guards 0.1: passed",
+        "guard_notes": [
+          "extractor flagged: The datasheet does not print pin numbers. The page 1 package drawing labels only D, G and S, and the",
+          "vision extraction: provenance cannot be text-verified; needs consensus"
+        ],
+        "pages_sent": 5,
+        "cost_usd": 0.1126,
+        "at": "2026-10-17T12:32:41"
+      },
+      "datasheet": {
+        "url": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8758121843959959552",
+        "pages": 5,
+        "sha256": "21d4589b279b3669",
+        "source_tier": "lcsc"
+      },
+      "cad": "KiCad official (CC-BY-SA 4.0)",
+      "pins": {
+        "total": 3,
+        "described": 3,
+        "cites_pages": true,
+        "refuses_to_fabricate": true
+      }
+    },
+    "viewers": {
+      "symbol": "viewers/symbol.html",
+      "footprint": "viewers/footprint.html"
+    },
+    "models_3d": [
+      {
+        "file": "fdv301n-hxy.step",
+        "role": "plain",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          2.5,
+          3,
+          1.2
+        ],
+        "zmin_mm": 0,
+        "centre_offset_mm": 0,
+        "footprint_binding": "identity",
+        "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+        "checked": "2026-10-17",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      },
+      {
+        "file": "fdv301n-hxy-etched.step",
+        "role": "eda",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          2.5,
+          3,
+          1.2
+        ],
+        "zmin_mm": 0,
+        "centre_offset_mm": 0,
+        "footprint_binding": "identity",
+        "sha256": "be32385defbd0f06bbbfa6170b16920c6b5df769c64c50bd61fee6c554c885c1",
+        "checked": "2026-10-17",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      }
+    ]
+  },
+  "metadata": {
+    "specs": {
+      "Manufacturer": "HXY MOSFET",
+      "Package": "SOT-23",
+      "Category": "Transistors/Thyristors",
+      "Pins": "3"
+    },
+    "characteristics": {
+      "version": 1,
+      "source": "datasheet",
+      "datasheet_sha256": "21d4589b279b3669613474088b52f87169a51c06ba374a23bf4b371b7a61a695",
+      "rows": [
+        {
+          "name": "Drain-Source Voltage",
+          "symbol": "VDS",
+          "kind": "absolute_maximum",
+          "unit": "V",
+          "min": null,
+          "typ": null,
+          "max": 30,
+          "conditions": "",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Gate-Source Voltage",
+          "symbol": "VGS",
+          "kind": "absolute_maximum",
+          "unit": "V",
+          "min": -20,
+          "typ": null,
+          "max": 20,
+          "conditions": "",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Continuous Drain Current",
+          "symbol": "ID",
+          "kind": "absolute_maximum",
+          "unit": "A",
+          "min": null,
+          "typ": null,
+          "max": 0.1,
+          "conditions": "TJ = 150℃, TA = 25℃",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Continuous Drain Current",
+          "symbol": "ID",
+          "kind": "absolute_maximum",
+          "unit": "A",
+          "min": null,
+          "typ": null,
+          "max": 0.07,
+          "conditions": "TJ = 150℃, TA = 100℃",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Drain Current-Pulsed",
+          "symbol": "IDM",
+          "kind": "absolute_maximum",
+          "unit": "A",
+          "min": null,
+          "typ": null,
+          "max": 0.65,
+          "conditions": "Note 1",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Maximum Power Dissipation",
+          "symbol": "PD",
+          "kind": "absolute_maximum",
+          "unit": "W",
+          "min": null,
+          "typ": null,
+          "max": 0.35,
+          "conditions": "",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Operating Junction and Storage Temperature Range",
+          "symbol": "TJ,TSTG",
+          "kind": "absolute_maximum",
+          "unit": "℃",
+          "min": -55,
+          "typ": null,
+          "max": 150,
+          "conditions": "",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Thermal Resistance, Junction-to-Ambient",
+          "symbol": "RθJA",
+          "kind": "thermal",
+          "unit": "℃/W",
+          "min": null,
+          "typ": null,
+          "max": 200,
+          "conditions": "Note 2",
+          "source_page": 1,
+          "source": "datasheet"
+        },
+        {
+          "name": "Drain-Source Breakdown Voltage",
+          "symbol": "VDS",
+          "kind": "electrical",
+          "unit": "V",
+          "min": 30,
+          "typ": null,
+          "max": null,
+          "conditions": "VGS = 0V, ID = 10µA",
+          "source_page": 2,
+          "source": "datasheet"
+        },
+        {
+          "name": "Zero Gate Voltage Drain Current",
+          "symbol": "IDSS",
+          "kind": "electrical",
+          "unit": "µA",
+          "min": null,
+          "typ": null,
+          "max": 0.2,
+          "conditions": "VDS = 30V, VGS = 0V",
+          "source_page": 2,
+          "source": "datasheet"
+        },
+        {
+          "name": "Gate-Source Leakage Current",
+          "symbol": "IGSS",
+          "kind": "electrical",
+          "unit": "µA",
+          "min": -2,
+          "typ": null,
+          "max": 2,
+          "conditions": "VGS = ±20V, VDS = 0V",
+          "source_page": 2,
+          "source": "datasheet"
+        },
+        {
+          "name": "Gate Threshold Voltage",
+          "symbol": "VGS(th)",
+          "kind": "electrical",
+          "unit": "V",
+          "min": 0.8,
+          "typ": null,
+          "max": 1.5,
+          "conditions": "VDS = 3V, ID = 100µA",
+          "source_page": 2,
+          "source": "datasheet"
+        },
+        {
+          "name": "Drain-Source On-Resistance",
+          "symbol": "RDS(on)",
+          "kind": "electrical",
+          "unit": "Ω",
+          "min": null,
+          "typ": null,
+          "max": 2.2,
+          "conditions": "VGS = 10V, ID = 10mA",
+          "source_page": 2,
+          "source": "datasheet"
+        },
+        {
+          "name": "Drain-Source On-Resistance",
+          "symbol": "RDS(on)",
+          "kind": "electrical",
+          "unit": "Ω",
+          "min": null,
+          "typ": null,
+          "max": 3,
+          "conditions": "VGS = 4.5V, ID = 1mA",
+          "source_page": 2,
+          "source": "datasheet"
+        },
+        {
+          "name": "Forward Transconductance",
+          "symbol": "gFS",
+          "kind": "electrical",
+          "unit": "mS",
+          "min": 20,
+          "typ": null,
+          "max": null,
+          "conditions": "VDS = 3V, ID = 10mA",
+          "source_page": 2,
+          "source": "datasheet"
+        }
+      ]
+    }
+  },
+  "variants": [],
+  "sections": [
+    "hero",
+    "viewers",
+    "readme",
+    "breadcrumbs",
+    "info"
+  ],
+  "discovery_triggers": [
+    "fdv301n-hxy"
+  ],
+  "discovery_pitch": "FDV301N-HXY (HXY MOSFET) component page: datasheet pinout, KiCad symbol, footprint and 3D.",
+  "author": {
+    "name": "Ray",
+    "email": "ray@adom.inc"
+  },
+  "dependencies": {},
+  "hero": {
+    "type": "image",
+    "path": "docs/hero.png"
+  },
+  "files": [
+    "page.json",
+    "README.md",
+    "fdv301n-hxy.kicad_sym",
+    "fdv301n-hxy.kicad_mod",
+    "fdv301n-hxy.glb",
+    "fdv301n-hxy.step",
+    "fdv301n-hxy.lbr",
+    "docs/hero.png",
+    "docs/fdv301n-hxy-datasheet.pdf",
+    "viewers/symbol.html",
+    "viewers/footprint.html",
+    "fdv301n-hxy-hero.glb",
+    "fdv301n-hxy-hero.overlay.json",
+    "fdv301n-hxy-etched.glb"
+  ],
+  "visibility": {
+    "public": true
+  }
+}

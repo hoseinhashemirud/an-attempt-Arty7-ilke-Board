@@ -1,0 +1,9 @@
+Manufacturer=Micron
+PartNumber=N25Q128A13ESF40G
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=16
+Version=1.1
+Released=2023-09-14 09:48:06
+Downloaded=2026-11-15 08:05:49
+3D=Y

@@ -1,0 +1,7600 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "92f36496-702c-4ee4-8be5-80bcd3506d9f")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_02x06_Top_Bottom"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 1.27 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x06_Top_Bottom"
+				(at 1.27 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_02x06_Top_Bottom_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 3.81 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -7.493)
+					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Small_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Small_US_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_US"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.016 -0.254 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor, US symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_US_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_US_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 204.47 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04364501-5f5e-4efb-bd53-98781246e168")
+	)
+	(junction
+		(at 26.67 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07783c26-d411-43d4-9125-4b06c48940f6")
+	)
+	(junction
+		(at 72.39 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "087badb0-8cba-4bfa-980d-67f44dc74156")
+	)
+	(junction
+		(at 200.66 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0fd40125-f422-4849-8add-70d721f2467b")
+	)
+	(junction
+		(at 53.34 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "125ad86b-019b-4847-87f8-2da0b957eddf")
+	)
+	(junction
+		(at 181.61 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1386e937-09fa-41a0-a4c9-1200d488b486")
+	)
+	(junction
+		(at 154.94 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1afe4233-df96-412b-b0bf-8c2f7401e3f9")
+	)
+	(junction
+		(at 154.94 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3009c662-45b5-4782-a08d-ac969aa8f759")
+	)
+	(junction
+		(at 26.67 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41b73e6d-58c6-4910-9660-fa7269f2b50a")
+	)
+	(junction
+		(at 149.86 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "441e2cb5-338a-473e-9321-600bdeca57d1")
+	)
+	(junction
+		(at 204.47 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f5ebc8a-fe73-4b77-a6da-3ad6872ab6a1")
+	)
+	(junction
+		(at 193.04 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a212c0a3-3abd-41f4-8071-f226f58a1d8a")
+	)
+	(junction
+		(at 53.34 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afe59cd4-ad6f-4fce-b296-e4cb72290f3a")
+	)
+	(junction
+		(at 26.67 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6331719-abaf-47de-abb5-6f4092d86792")
+	)
+	(junction
+		(at 215.9 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4a8bd19-5116-41ed-bb2d-2c33ad1e3fe7")
+	)
+	(junction
+		(at 203.2 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e603f347-e809-4e23-93f8-21e8a806de3c")
+	)
+	(junction
+		(at 148.59 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3f41a5c-fc38-44bf-92e6-1460e8ab507a")
+	)
+	(junction
+		(at 154.94 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc2f81f3-ae4e-46b3-a879-21225ab47f13")
+	)
+	(wire
+		(pts
+			(xy 161.29 77.47) (xy 148.59 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "001ed271-94aa-4e16-8258-f0a348695494")
+	)
+	(wire
+		(pts
+			(xy 135.89 64.77) (xy 148.59 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002fbc0d-a918-4e7b-9f48-298962614492")
+	)
+	(wire
+		(pts
+			(xy 97.79 68.58) (xy 83.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0047c919-4cd1-4655-b1a4-61fc462c278a")
+	)
+	(wire
+		(pts
+			(xy 179.07 132.08) (xy 184.15 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05259902-bbaf-4737-bfe2-632408990c3b")
+	)
+	(wire
+		(pts
+			(xy 168.91 41.91) (xy 168.91 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0685384a-5ba3-4197-ba3e-ff553bf1b6ea")
+	)
+	(wire
+		(pts
+			(xy 186.69 64.77) (xy 179.07 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07aef163-89b8-4495-865d-d12ff834d850")
+	)
+	(wire
+		(pts
+			(xy 215.9 143.51) (xy 215.9 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a2151c2-cd8a-4118-8922-7e092935feb8")
+	)
+	(wire
+		(pts
+			(xy 116.84 34.29) (xy 132.08 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a704939-905c-431e-b31c-e20cf251836d")
+	)
+	(wire
+		(pts
+			(xy 66.04 76.2) (xy 66.04 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ad448ff-1791-40b8-88a8-ffcc777faa91")
+	)
+	(wire
+		(pts
+			(xy 154.94 132.08) (xy 154.94 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c6cc402-1181-4ace-a18e-d3e168559c7c")
+	)
+	(wire
+		(pts
+			(xy 27.94 39.37) (xy 35.56 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2e0a58-e698-420f-b4c1-8828135734fb")
+	)
+	(wire
+		(pts
+			(xy 149.86 46.99) (xy 149.86 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5fcd8c-2030-49e8-87a4-281fc8ce3d00")
+	)
+	(wire
+		(pts
+			(xy 173.99 69.85) (xy 161.29 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12042822-2e9a-408a-a11d-59e8180e377b")
+	)
+	(wire
+		(pts
+			(xy 135.89 69.85) (xy 148.59 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "128572c1-7a8b-4ec0-96ac-6b7f2dac4683")
+	)
+	(wire
+		(pts
+			(xy 193.04 31.75) (xy 180.34 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c914d7-4b9c-4276-89f5-ca983c5ad3f1")
+	)
+	(wire
+		(pts
+			(xy 27.94 31.75) (xy 35.56 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13d9ad4a-d5ee-42b9-8305-18b06c277b52")
+	)
+	(wire
+		(pts
+			(xy 97.79 71.12) (xy 83.82 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13fe36fc-2f76-43db-a9d6-745c9d1752ee")
+	)
+	(wire
+		(pts
+			(xy 53.34 41.91) (xy 46.99 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "147179dc-a3d9-4afd-a66e-f63dc540d15a")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 53.34 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14d23c8a-867d-4f36-b539-1905fc6f5d74")
+	)
+	(wire
+		(pts
+			(xy 26.67 157.48) (xy 26.67 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14e31fa2-f966-4201-b2c0-1c62ba952b23")
+	)
+	(wire
+		(pts
+			(xy 20.32 63.5) (xy 35.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "154385d9-5b1b-4d2b-823b-311f7b02c9f9")
+	)
+	(wire
+		(pts
+			(xy 93.98 142.24) (xy 101.6 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16ada963-6438-46c5-89fb-639276793df5")
+	)
+	(wire
+		(pts
+			(xy 135.89 67.31) (xy 148.59 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "180eb326-f661-447a-afc7-d1c7a9f54710")
+	)
+	(wire
+		(pts
+			(xy 78.74 63.5) (xy 66.04 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19fde8a3-a150-4fe0-a254-8e3a728b298b")
+	)
+	(wire
+		(pts
+			(xy 72.39 48.26) (xy 72.39 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a1b752b-5cab-42e6-8541-02e26ceb9188")
+	)
+	(wire
+		(pts
+			(xy 167.64 72.39) (xy 167.64 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a4a75b3-ad07-4ba7-87b2-4a05b1e8dde1")
+	)
+	(wire
+		(pts
+			(xy 27.94 34.29) (xy 35.56 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d0e4d8b-7cfe-4d0f-9835-a1b061debfb0")
+	)
+	(wire
+		(pts
+			(xy 168.91 121.92) (xy 154.94 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d4ad701-0564-4ad6-973a-a3ed58b99ad5")
+	)
+	(wire
+		(pts
+			(xy 87.63 154.94) (xy 97.79 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ddd7496-00a5-4102-a7d3-fbca047d00b2")
+	)
+	(wire
+		(pts
+			(xy 78.74 71.12) (xy 66.04 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e90743c-f915-4eff-b8e3-4c39328a9fd2")
+	)
+	(wire
+		(pts
+			(xy 40.64 39.37) (xy 53.34 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23635322-93ba-4ec3-8c97-5753678b3696")
+	)
+	(wire
+		(pts
+			(xy 186.69 62.23) (xy 179.07 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "248929b2-1a68-46ac-b9f5-43537bad581a")
+	)
+	(wire
+		(pts
+			(xy 26.67 120.65) (xy 26.67 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "269f1356-c246-4e7f-89fc-9457e44fa96e")
+	)
+	(wire
+		(pts
+			(xy 193.04 39.37) (xy 180.34 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26a05a02-bcac-4e2d-8d59-252a3496ab13")
+	)
+	(wire
+		(pts
+			(xy 148.59 77.47) (xy 148.59 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a9a82a2-4fa3-454f-9456-0a25fce51b4d")
+	)
+	(wire
+		(pts
+			(xy 40.64 31.75) (xy 53.34 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2acbeb7b-4142-482a-bab9-065e3da4c4d2")
+	)
+	(wire
+		(pts
+			(xy 26.67 144.78) (xy 26.67 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c10b283-cd23-4cb7-8d0c-8b0e5e5dd84e")
+	)
+	(wire
+		(pts
+			(xy 97.79 63.5) (xy 83.82 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d363211-b2bd-4b85-a053-2e4172f07bda")
+	)
+	(wire
+		(pts
+			(xy 73.66 152.4) (xy 77.47 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ddb0cb1-20c8-4da9-8752-637ea7177ef3")
+	)
+	(wire
+		(pts
+			(xy 20.32 68.58) (xy 35.56 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ddf1bea-bfd3-4a6b-a153-66419a81e456")
+	)
+	(wire
+		(pts
+			(xy 179.07 143.51) (xy 184.15 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32e41f85-bc41-440c-a8a4-f9999625e848")
+	)
+	(wire
+		(pts
+			(xy 179.07 121.92) (xy 184.15 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3318b375-ffb0-4b73-beb9-89d4d2af7a8b")
+	)
+	(wire
+		(pts
+			(xy 161.29 72.39) (xy 167.64 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36aac989-aed9-4992-832d-04985f45ca21")
+	)
+	(wire
+		(pts
+			(xy 66.04 44.45) (xy 66.04 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e26ca9f-9d11-4fb1-88e2-540b7aea4417")
+	)
+	(wire
+		(pts
+			(xy 72.39 41.91) (xy 72.39 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e832b71-1a66-41d3-b597-3db7e559ae5f")
+	)
+	(wire
+		(pts
+			(xy 154.94 143.51) (xy 154.94 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f716e1c-4525-473f-99ad-83a9b40aad8a")
+	)
+	(wire
+		(pts
+			(xy 143.51 41.91) (xy 143.51 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40f0642d-c254-4bc2-8738-fddcbbc76127")
+	)
+	(wire
+		(pts
+			(xy 168.91 143.51) (xy 154.94 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42fb2278-de4c-47cb-ac96-dc297df798c7")
+	)
+	(wire
+		(pts
+			(xy 149.86 41.91) (xy 143.51 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "439cdeb8-1e50-4c36-b258-1147ddc881de")
+	)
+	(wire
+		(pts
+			(xy 77.47 118.11) (xy 90.17 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4403feee-acdf-412b-ad41-fab0bd166610")
+	)
+	(wire
+		(pts
+			(xy 137.16 36.83) (xy 149.86 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44ea6291-0c42-45bf-a0fe-6d010587b693")
+	)
+	(wire
+		(pts
+			(xy 137.16 34.29) (xy 149.86 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48070f35-0cf0-4d59-91f4-06115b920255")
+	)
+	(wire
+		(pts
+			(xy 137.16 31.75) (xy 149.86 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "484f9814-bd32-4b1e-b715-9896656acb43")
+	)
+	(wire
+		(pts
+			(xy 215.9 163.83) (xy 204.47 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a30eb02-0ec3-41bd-947c-fb79d2253683")
+	)
+	(wire
+		(pts
+			(xy 66.04 41.91) (xy 72.39 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c848418-b78a-4223-85d6-13ef489df71f")
+	)
+	(wire
+		(pts
+			(xy 186.69 69.85) (xy 179.07 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ce49783-7473-429b-8c25-9710e4657327")
+	)
+	(wire
+		(pts
+			(xy 142.24 72.39) (xy 142.24 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d03b851-04be-41ab-81d1-8a012297e7f4")
+	)
+	(wire
+		(pts
+			(xy 215.9 143.51) (xy 220.98 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eceb6e8-2957-47d3-b7d6-619dbe689818")
+	)
+	(wire
+		(pts
+			(xy 46.99 128.27) (xy 46.99 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5005272c-346f-46f1-9ee1-73f645ace1a1")
+	)
+	(wire
+		(pts
+			(xy 204.47 132.08) (xy 220.98 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504604a7-d941-40ea-ab53-647a86a0f662")
+	)
+	(wire
+		(pts
+			(xy 186.69 67.31) (xy 179.07 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50d78de8-0d5a-40c7-bd1b-6f110bd20fa4")
+	)
+	(wire
+		(pts
+			(xy 161.29 74.93) (xy 161.29 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54c79835-1439-48a9-a0a6-20191e3b21e7")
+	)
+	(wire
+		(pts
+			(xy 27.94 36.83) (xy 35.56 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55176fa5-1094-495b-8b0b-e6e19e961440")
+	)
+	(wire
+		(pts
+			(xy 53.34 78.74) (xy 53.34 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55d37778-f763-45c2-a4ea-65d2b2202805")
+	)
+	(wire
+		(pts
+			(xy 78.74 31.75) (xy 66.04 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "565e33cd-0de6-41a2-b8ef-c99c89d79eac")
+	)
+	(wire
+		(pts
+			(xy 53.34 46.99) (xy 53.34 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56d0affe-69ae-4dc6-a231-c124b59686ce")
+	)
+	(wire
+		(pts
+			(xy 123.19 69.85) (xy 130.81 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57b71b7f-95cf-4717-b465-a4e9f9a7448f")
+	)
+	(wire
+		(pts
+			(xy 215.9 161.29) (xy 215.9 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f790ac-cd17-4fb8-8197-4bdf41b03bdc")
+	)
+	(wire
+		(pts
+			(xy 60.96 130.81) (xy 78.74 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "592b4908-19e2-4799-8984-5384c4a0faec")
+	)
+	(wire
+		(pts
+			(xy 46.99 41.91) (xy 46.99 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59bf3c1c-3fc9-4ccf-b831-b11437a1fe74")
+	)
+	(wire
+		(pts
+			(xy 154.94 121.92) (xy 154.94 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a49d1fe-6087-40fa-bed5-e51316349e06")
+	)
+	(wire
+		(pts
+			(xy 86.36 130.81) (xy 95.25 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4a5d33-4162-4114-abb4-a7c68e9b7a9d")
+	)
+	(wire
+		(pts
+			(xy 193.04 161.29) (xy 193.04 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c000519-fcce-463c-b2d1-c0082bec9ceb")
+	)
+	(wire
+		(pts
+			(xy 204.47 132.08) (xy 204.47 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d12bc3f-037e-47a8-9999-1c93655b6e42")
+	)
+	(wire
+		(pts
+			(xy 97.79 66.04) (xy 83.82 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60223b1d-907a-44ce-83f9-7808fa854626")
+	)
+	(wire
+		(pts
+			(xy 66.04 46.99) (xy 53.34 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63d92b67-5cd1-48fa-b7b2-6fcbac9bf6b8")
+	)
+	(wire
+		(pts
+			(xy 78.74 66.04) (xy 66.04 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651017f8-b6e0-4ffa-8f57-a8ed7a338627")
+	)
+	(wire
+		(pts
+			(xy 175.26 39.37) (xy 162.56 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e9b042-9456-407e-a509-5af6173df327")
+	)
+	(wire
+		(pts
+			(xy 78.74 34.29) (xy 66.04 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e79c51e-d422-45dc-bf2d-42c2a788ab09")
+	)
+	(wire
+		(pts
+			(xy 200.66 110.49) (xy 200.66 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fe65a3b-1083-49ff-aa22-8b918a81fdd8")
+	)
+	(wire
+		(pts
+			(xy 35.56 115.57) (xy 26.67 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7197318a-ac81-4631-9b48-e6368de6aab3")
+	)
+	(wire
+		(pts
+			(xy 203.2 121.92) (xy 220.98 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71c7fedf-6f77-4739-bbac-866c2ce215cb")
+	)
+	(wire
+		(pts
+			(xy 40.64 66.04) (xy 53.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "729c138c-d5d3-4f96-9bc1-b1510f960f61")
+	)
+	(wire
+		(pts
+			(xy 91.44 31.75) (xy 83.82 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7456c1bc-d9e7-47b9-a5c8-ae21be0a80bf")
+	)
+	(wire
+		(pts
+			(xy 53.34 78.74) (xy 53.34 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750006a2-4aa5-47ea-96bb-ba72b2f16d7a")
+	)
+	(wire
+		(pts
+			(xy 26.67 133.35) (xy 50.8 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75fb0455-06f7-47a3-811a-3a6af024eb2b")
+	)
+	(wire
+		(pts
+			(xy 46.99 73.66) (xy 46.99 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "760fda92-4f24-4a52-af5a-1934bfc3a73f")
+	)
+	(wire
+		(pts
+			(xy 148.59 72.39) (xy 142.24 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b3f05c0-987c-4756-9c6a-7f60b08945bf")
+	)
+	(wire
+		(pts
+			(xy 116.84 36.83) (xy 132.08 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bd2ef39-cc67-43bb-8d71-2449d6938365")
+	)
+	(wire
+		(pts
+			(xy 74.93 142.24) (xy 86.36 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd297bb-146b-41dd-b396-85146bef616f")
+	)
+	(wire
+		(pts
+			(xy 173.99 64.77) (xy 161.29 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a76d3d-577a-4db1-9a94-922053bfd496")
+	)
+	(wire
+		(pts
+			(xy 50.8 128.27) (xy 46.99 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81d09840-1e60-417c-9887-b55697411da7")
+	)
+	(wire
+		(pts
+			(xy 148.59 77.47) (xy 148.59 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83ceb2b2-fd98-445d-8df7-83b70aec132d")
+	)
+	(wire
+		(pts
+			(xy 193.04 34.29) (xy 180.34 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "879554b0-1e33-4733-a05d-55abf7b068fa")
+	)
+	(wire
+		(pts
+			(xy 175.26 31.75) (xy 162.56 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d2a1cf7-7495-4546-95eb-50fca96d2007")
+	)
+	(wire
+		(pts
+			(xy 191.77 121.92) (xy 203.2 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e8cbbea-4a70-43c1-b89a-e143294fe2b5")
+	)
+	(wire
+		(pts
+			(xy 135.89 62.23) (xy 148.59 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8efd6f23-6ebc-4e6b-9a82-c716deb67f3e")
+	)
+	(wire
+		(pts
+			(xy 78.74 36.83) (xy 66.04 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92907892-8c17-44c9-a117-945d5333e28b")
+	)
+	(wire
+		(pts
+			(xy 26.67 115.57) (xy 26.67 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93eab642-367c-45ab-8e89-3b87d65cf641")
+	)
+	(wire
+		(pts
+			(xy 191.77 143.51) (xy 215.9 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94b839ef-feab-432c-81b1-d3eb4f01384a")
+	)
+	(wire
+		(pts
+			(xy 203.2 151.13) (xy 193.04 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94cbf736-3249-4b9c-8336-1234a617f2cb")
+	)
+	(wire
+		(pts
+			(xy 105.41 154.94) (xy 113.03 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "988a2b3a-448a-4c60-89e1-83e723f17655")
+	)
+	(wire
+		(pts
+			(xy 91.44 39.37) (xy 83.82 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9984893c-f61e-4f3d-b93e-a4d01570f324")
+	)
+	(wire
+		(pts
+			(xy 200.66 110.49) (xy 220.98 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99a187f0-88cf-4ba3-8bde-4d47ab223091")
+	)
+	(wire
+		(pts
+			(xy 193.04 163.83) (xy 181.61 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d718305-23aa-455d-96d1-551a9724c2ca")
+	)
+	(wire
+		(pts
+			(xy 137.16 39.37) (xy 149.86 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e44bbb3-c52f-4f8d-9272-648dd0f698ef")
+	)
+	(wire
+		(pts
+			(xy 45.72 118.11) (xy 69.85 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd96e05-8915-4293-86db-91e376fa92b4")
+	)
+	(wire
+		(pts
+			(xy 91.44 34.29) (xy 83.82 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0219c4d-0ac8-449a-b858-5faab2b5c8be")
+	)
+	(wire
+		(pts
+			(xy 40.64 71.12) (xy 53.34 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a06dafa3-b64d-47d2-a012-5149e478309d")
+	)
+	(wire
+		(pts
+			(xy 181.61 163.83) (xy 168.91 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1dd286d-2c93-4d3a-aa38-b9d138ae142d")
+	)
+	(wire
+		(pts
+			(xy 35.56 120.65) (xy 26.67 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a35494db-e0d2-4b17-a1d6-c16c98e6f21a")
+	)
+	(wire
+		(pts
+			(xy 116.84 39.37) (xy 132.08 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a41587f4-d177-4d2d-a58c-3f5a510b2574")
+	)
+	(wire
+		(pts
+			(xy 149.86 46.99) (xy 149.86 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4ca1061-cde1-4fce-85e6-e2f9ccbcda0c")
+	)
+	(wire
+		(pts
+			(xy 40.64 34.29) (xy 53.34 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a61eef27-155a-4d21-a4bb-094f0bffefbf")
+	)
+	(wire
+		(pts
+			(xy 123.19 64.77) (xy 130.81 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7cf3080-1c10-4bf0-9d36-8966002b55fb")
+	)
+	(wire
+		(pts
+			(xy 162.56 46.99) (xy 149.86 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9657981-16aa-4417-9595-9e94c5e1b5f1")
+	)
+	(wire
+		(pts
+			(xy 175.26 36.83) (xy 162.56 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa2a97e3-04fb-4785-98ec-653ea023d501")
+	)
+	(wire
+		(pts
+			(xy 191.77 132.08) (xy 204.47 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa4369ab-8d43-464e-b047-353057ff4ea4")
+	)
+	(wire
+		(pts
+			(xy 20.32 66.04) (xy 35.56 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab9e0b97-1a17-429a-9ba2-ea2d3159452a")
+	)
+	(wire
+		(pts
+			(xy 193.04 151.13) (xy 193.04 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aba44340-e240-47c8-9155-b4ab56f98035")
+	)
+	(wire
+		(pts
+			(xy 168.91 132.08) (xy 154.94 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acd187e5-06dd-4d51-a239-62cba5e5809f")
+	)
+	(wire
+		(pts
+			(xy 60.96 139.7) (xy 64.77 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aff12a24-d500-4d63-83fa-d8da9a200f94")
+	)
+	(wire
+		(pts
+			(xy 162.56 41.91) (xy 168.91 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b29cfea6-2143-4362-b64e-f29689a98ad8")
+	)
+	(wire
+		(pts
+			(xy 66.04 73.66) (xy 72.39 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b32a152e-040f-4da0-8f0f-06a41d07a7b4")
+	)
+	(wire
+		(pts
+			(xy 204.47 161.29) (xy 204.47 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5faa2f6-85f1-4913-acb4-d718264ad6c4")
+	)
+	(wire
+		(pts
+			(xy 40.64 63.5) (xy 53.34 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9ebe52b-dad2-4e97-b588-05c5034971ed")
+	)
+	(wire
+		(pts
+			(xy 191.77 110.49) (xy 200.66 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba4ec7bf-2e66-4669-a594-65ef92a2153d")
+	)
+	(wire
+		(pts
+			(xy 123.19 62.23) (xy 130.81 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfafcd73-e678-4979-b373-4005d23b8dc6")
+	)
+	(wire
+		(pts
+			(xy 181.61 149.86) (xy 181.61 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c046447c-85a9-4060-a6a5-47e6bbc99a3b")
+	)
+	(wire
+		(pts
+			(xy 116.84 31.75) (xy 132.08 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3645898-faf7-48dc-b1c5-ca60a6b7031a")
+	)
+	(wire
+		(pts
+			(xy 72.39 73.66) (xy 72.39 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c41174fa-a7f9-44cf-bbbe-d09c9e9e967b")
+	)
+	(wire
+		(pts
+			(xy 40.64 36.83) (xy 53.34 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4c10558-11f1-46d3-892a-1ee933bd9994")
+	)
+	(wire
+		(pts
+			(xy 78.74 39.37) (xy 66.04 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5f40ff5-e65d-485e-bc2b-dc4276a8f369")
+	)
+	(wire
+		(pts
+			(xy 154.94 110.49) (xy 154.94 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9e540d0-fb7b-4e5a-b545-5f35ef20bfdd")
+	)
+	(wire
+		(pts
+			(xy 26.67 144.78) (xy 64.77 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca29ac4d-e402-4948-8a61-d0ea95eba9a2")
+	)
+	(wire
+		(pts
+			(xy 200.66 149.86) (xy 181.61 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cab1542a-974d-4e06-ad18-a779ffec62d2")
+	)
+	(wire
+		(pts
+			(xy 181.61 161.29) (xy 181.61 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdff20c2-2780-40b4-ac4c-25ad607fe5cb")
+	)
+	(wire
+		(pts
+			(xy 173.99 67.31) (xy 161.29 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebb4690-bd6e-4cb6-858c-7ad64668bf0a")
+	)
+	(wire
+		(pts
+			(xy 91.44 36.83) (xy 83.82 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8e36e9-4bdc-40e6-88a8-09089b483ab2")
+	)
+	(wire
+		(pts
+			(xy 175.26 34.29) (xy 162.56 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d29c5bda-f4bc-4510-8b12-9ebb6af20ebb")
+	)
+	(wire
+		(pts
+			(xy 53.34 46.99) (xy 53.34 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3b75b42-50d8-405f-a16a-292e2531c651")
+	)
+	(wire
+		(pts
+			(xy 203.2 121.92) (xy 203.2 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d48e0bf6-e0f2-4eaf-9e03-2cd8ba0a26b7")
+	)
+	(wire
+		(pts
+			(xy 204.47 163.83) (xy 193.04 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac9c5c8-3da1-4614-95bb-f17cc4d5dd4e")
+	)
+	(wire
+		(pts
+			(xy 78.74 68.58) (xy 66.04 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db28e540-edb7-4c15-b2e0-a32a269cf527")
+	)
+	(wire
+		(pts
+			(xy 179.07 110.49) (xy 184.15 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd0beb01-bcbc-491d-b0d6-4d6d34a7512a")
+	)
+	(wire
+		(pts
+			(xy 53.34 73.66) (xy 46.99 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e18b7286-a09e-43ba-927e-9be3555511a3")
+	)
+	(wire
+		(pts
+			(xy 40.64 68.58) (xy 53.34 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e261b2d8-9ef9-4420-b0c3-cbba897fd7ea")
+	)
+	(wire
+		(pts
+			(xy 46.99 48.26) (xy 72.39 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e58d1648-ed51-4e99-b6ca-1400d0232baf")
+	)
+	(wire
+		(pts
+			(xy 193.04 36.83) (xy 180.34 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b71363-7ea5-44c7-8c8f-34c39ce52b91")
+	)
+	(wire
+		(pts
+			(xy 168.91 110.49) (xy 154.94 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e86fa472-f6f3-4d9d-ab18-d33f710d37a7")
+	)
+	(wire
+		(pts
+			(xy 26.67 133.35) (xy 26.67 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1c8d08-a1c7-409b-82fb-5937bd664a47")
+	)
+	(wire
+		(pts
+			(xy 168.91 163.83) (xy 168.91 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c90942-d60e-41df-bcd6-736a13ff2c46")
+	)
+	(wire
+		(pts
+			(xy 26.67 157.48) (xy 77.47 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f33a43d8-0748-49ba-9101-3d6c0dd6ab1d")
+	)
+	(wire
+		(pts
+			(xy 173.99 62.23) (xy 161.29 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4d66ebb-fbc5-4a0b-a931-f974dcf62eec")
+	)
+	(wire
+		(pts
+			(xy 162.56 44.45) (xy 162.56 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc4bdb51-b643-4e30-98d5-e2f2d2299f80")
+	)
+	(wire
+		(pts
+			(xy 123.19 67.31) (xy 130.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce4c0fd-d85f-4a09-ad84-c3c359659b4a")
+	)
+	(wire
+		(pts
+			(xy 20.32 71.12) (xy 35.56 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6d1907-63d8-4be4-bb26-afeb717a3a4f")
+	)
+	(hierarchical_label "JB3_P"
+		(shape input)
+		(at 97.79 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a5ccb35-6aff-43f2-b24c-86a5f6370c28")
+	)
+	(hierarchical_label "JC2_P"
+		(shape input)
+		(at 116.84 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0fac7288-50b9-476a-a4fd-97cc22fe3ca4")
+	)
+	(hierarchical_label "JA7"
+		(shape input)
+		(at 91.44 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1542e268-bcb5-40b8-8dac-f3991e5b7196")
+	)
+	(hierarchical_label "JA3"
+		(shape input)
+		(at 27.94 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "163ecb16-796d-44cf-9930-c0a8672fffc9")
+	)
+	(hierarchical_label "JA1"
+		(shape input)
+		(at 27.94 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1712f337-5500-46cd-886e-18e1d5c6a1f8")
+	)
+	(hierarchical_label "BTN0"
+		(shape input)
+		(at 220.98 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2042318f-0446-43ce-b27a-3bb109a921d3")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 72.39 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c5ec8fd-9b6f-4db1-a426-d7714e8e09e6")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 167.64 73.66 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d09caa9-436b-4b78-b2ee-bd7d0440e9b9")
+	)
+	(hierarchical_label "JC2_N"
+		(shape input)
+		(at 116.84 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "364d855f-75ed-459a-bf0e-fb9dda0a9eb2")
+	)
+	(hierarchical_label "JB2_N"
+		(shape input)
+		(at 20.32 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36a376c2-3b4a-4164-a17c-e5bbe713cb09")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 168.91 167.64 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b0b00bb-35c4-40c7-af0f-bb8ae61ab952")
+	)
+	(hierarchical_label "JC4_P"
+		(shape input)
+		(at 193.04 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3cef8add-5725-4a2e-888d-da3d223c6a7a")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 72.39 50.8 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f25e288-34a6-44c9-bd57-81b839a98311")
+	)
+	(hierarchical_label "JD10"
+		(shape input)
+		(at 186.69 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ffc58fa-ed95-428d-8f85-830f6c943a68")
+	)
+	(hierarchical_label "JD1"
+		(shape input)
+		(at 123.19 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "525eae78-0984-4840-8b88-a773509bf0d4")
+	)
+	(hierarchical_label "JB2_P"
+		(shape input)
+		(at 20.32 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cdcbc0f-15b8-4a54-be66-56414b872172")
+	)
+	(hierarchical_label "BTN1"
+		(shape input)
+		(at 220.98 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "606babf2-23a0-498c-8211-d3015ffe8382")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 168.91 43.18 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "637f3b35-8d48-496b-b453-b7a2db198ab9")
+	)
+	(hierarchical_label "BTN2"
+		(shape input)
+		(at 220.98 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6593dfaf-faa5-48ed-b577-19c9b00be3b0")
+	)
+	(hierarchical_label "JB4_N"
+		(shape input)
+		(at 97.79 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6acc1fbe-aa2f-4c7b-a340-e2075a71dc5e")
+	)
+	(hierarchical_label "BTN3"
+		(shape input)
+		(at 220.98 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b98556e-3bca-410d-8d3a-00d1b3b47bd7")
+	)
+	(hierarchical_label "SW0"
+		(shape input)
+		(at 90.17 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c9d85b7-5ae3-4b88-ae10-3f7aff66006f")
+	)
+	(hierarchical_label "JB4_P"
+		(shape input)
+		(at 97.79 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e1fe4ff-2188-4fb6-ba00-6892f973dcc6")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 46.99 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e6c4992-a1a9-49f7-bf79-1b598c901bc2")
+	)
+	(hierarchical_label "JB1_P"
+		(shape input)
+		(at 20.32 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73303c52-3d7d-4fa7-a22c-ad2c05cb020a")
+	)
+	(hierarchical_label "JC1_P"
+		(shape input)
+		(at 116.84 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77171651-0675-4e7f-8ca3-3ffd5e3269a8")
+	)
+	(hierarchical_label "JD7"
+		(shape input)
+		(at 186.69 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7afeb8b4-f4b0-4bb3-871b-f98328ccce5e")
+	)
+	(hierarchical_label "JD9"
+		(shape input)
+		(at 186.69 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e6be28b-e2cf-4f27-98a0-4faa85088469")
+	)
+	(hierarchical_label "JB1-N"
+		(shape input)
+		(at 20.32 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7e95748c-bbd6-4462-aa9b-701610281944")
+	)
+	(hierarchical_label "VCC3V3"
+		(shape input)
+		(at 26.67 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ecfaa38-b454-47cf-85f5-82a6dfac0b1b")
+	)
+	(hierarchical_label "JC3_N"
+		(shape input)
+		(at 193.04 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f6cfd21-1635-4f19-80a3-1f6ed1ca5500")
+	)
+	(hierarchical_label "JD3"
+		(shape input)
+		(at 123.19 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "80f27b12-9fee-4661-a420-b46822243b3e")
+	)
+	(hierarchical_label "JA2"
+		(shape input)
+		(at 27.94 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "834c853d-6005-4f39-8312-416cd716d2c4")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 142.24 73.66 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "911421b0-31dd-4667-b72f-dd157dc0431f")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 143.51 43.18 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93a6a3be-b2b3-45dc-835a-a1bbf4a432de")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 26.67 163.83 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9749f3eb-8f09-46ac-b5e5-92d67225a4e0")
+	)
+	(hierarchical_label "SW1"
+		(shape input)
+		(at 95.25 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b69a0bc-a2cf-4358-9f1d-929741edd6b8")
+	)
+	(hierarchical_label "JB3_N"
+		(shape input)
+		(at 97.79 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c16afd9-7cd6-4111-a653-eae3bf6bc153")
+	)
+	(hierarchical_label "SW3"
+		(shape input)
+		(at 113.03 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a42f8a98-a836-4f15-84fa-1c9e8b3b1441")
+	)
+	(hierarchical_label "JA10"
+		(shape input)
+		(at 91.44 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a7111b7e-f301-4f5d-84d9-16557010e9f1")
+	)
+	(hierarchical_label "JC1_N"
+		(shape input)
+		(at 116.84 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b01854fe-50ed-4765-9ebf-73988a63fac9")
+	)
+	(hierarchical_label "SW2"
+		(shape input)
+		(at 101.6 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b16cea67-fe6e-408a-bcb8-3901c6a3a288")
+	)
+	(hierarchical_label "VCC3V3"
+		(shape input)
+		(at 148.59 78.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4b44e59-5a04-4418-894c-e791abfc9132")
+	)
+	(hierarchical_label "VCC3V3"
+		(shape input)
+		(at 53.34 49.53 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b87f95c4-08e8-41ee-8764-29da01c4f52a")
+	)
+	(hierarchical_label "JA8"
+		(shape input)
+		(at 91.44 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c062243c-ed6a-46ae-a392-f69ef7e0cfd9")
+	)
+	(hierarchical_label "JD4"
+		(shape input)
+		(at 123.19 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c2249bef-63fb-4d24-888c-6c032d94b6b3")
+	)
+	(hierarchical_label "VCC3V3"
+		(shape input)
+		(at 154.94 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca26aaa5-2fcd-42e6-956c-e839d29b5e3a")
+	)
+	(hierarchical_label "JA4"
+		(shape input)
+		(at 27.94 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb342b1e-4215-4865-8c02-4b0bec81dd5a")
+	)
+	(hierarchical_label "VCC3V3"
+		(shape input)
+		(at 53.34 82.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ce38640b-4fc8-402f-b194-0c7e73eee160")
+	)
+	(hierarchical_label "JD8"
+		(shape input)
+		(at 186.69 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d375edc9-1999-4e19-aaf0-e5408f3c83ff")
+	)
+	(hierarchical_label "JA9"
+		(shape input)
+		(at 91.44 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dab7b1f9-5e5f-4be1-9525-c911bda8383d")
+	)
+	(hierarchical_label "JC3_P"
+		(shape input)
+		(at 193.04 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e05df926-a005-4a61-9d78-a0908bcd5c70")
+	)
+	(hierarchical_label "JD2"
+		(shape input)
+		(at 123.19 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f1b5edbe-501b-4720-be0a-20c8757d31b6")
+	)
+	(hierarchical_label "VCC3V3"
+		(shape input)
+		(at 149.86 48.26 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fe13ed7e-df89-4748-876a-012f742fda3c")
+	)
+	(hierarchical_label "JC4_N"
+		(shape input)
+		(at 193.04 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fea36685-ba69-4e29-a481-f03f719c1e17")
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 82.55 154.94 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "049156ce-8bda-4e5d-aff6-aab3dd7fbfed")
+		(property "Reference" "SW5"
+			(at 82.55 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 82.55 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 82.55 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 82.55 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 82.55 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e74aa86e-c8f7-4e01-ab33-59c6cff69dea")
+		)
+		(pin "3"
+			(uuid "a3e2d678-f9d4-4fc5-8003-db4adcc693a3")
+		)
+		(pin "1"
+			(uuid "b7a680a0-2d50-4e8a-a483-6ec7945b349e")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 215.9 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "056afd66-5e42-423f-9b40-f3550937f19f")
+		(property "Reference" "R78"
+			(at 218.44 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 218.44 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 216.916 157.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 215.9 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 215.9 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1fd57ee1-edc5-4b3e-94bf-e92a180572a0")
+		)
+		(pin "2"
+			(uuid "5bafb7b6-b07f-460a-99bc-5ad81e9ab866")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 193.04 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05f0c837-c2d9-4165-9db7-0fce904f2d19")
+		(property "Reference" "R76"
+			(at 195.58 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 195.58 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 194.056 157.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 193.04 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 193.04 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fcea196c-74e1-4f63-817b-1193b328f8af")
+		)
+		(pin "2"
+			(uuid "d75e368e-8bc3-491c-835e-8c38e12c6f8f")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 36.83 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "07b3bbd0-3422-4517-ad50-a25983e88197")
+		(property "Reference" "R46"
+			(at 84.582 37.846 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 77.978 37.592 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "14b6cf4e-1b5e-45d5-9562-31c0606c6c34")
+		)
+		(pin "1"
+			(uuid "be80e68e-8588-4e39-a24a-44b257761514")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 40.64 118.11 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bd19bb9-8e38-4442-b986-76723a75f68b")
+		(property "Reference" "SW2"
+			(at 40.64 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 40.64 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 40.64 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 40.64 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5237614d-df7d-40e2-8d62-8b3713638e1f")
+		)
+		(pin "3"
+			(uuid "262ba876-4174-42ab-a82a-38ed24cbe521")
+		)
+		(pin "1"
+			(uuid "6893299a-6ec2-4767-b547-9b49a5dbabd5")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 73.66 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d3e5071-c55b-496f-b7b4-f489d76ed0ee")
+		(property "Reference" "#PWR0101"
+			(at 73.66 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 73.66 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 73.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4e6c7c11-1fd3-4bc5-bb68-7a2ade9618ff")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 177.8 36.83 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0e78f1b6-dfb6-44c1-90cb-6b7617f7c5e6")
+		(property "Reference" "R69"
+			(at 181.102 37.846 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 174.498 37.592 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 177.8 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 177.8 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1faf6cd5-222a-439e-8185-a9c448da88c1")
+		)
+		(pin "1"
+			(uuid "f7702e08-0404-4195-b5f7-66033bf2fa1f")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 55.88 130.81 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e928287-551f-4729-972d-2acde92bdae0")
+		(property "Reference" "SW3"
+			(at 55.88 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 55.88 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 55.88 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 55.88 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "66244c38-fd52-455f-878f-7486b399e90d")
+		)
+		(pin "3"
+			(uuid "cf3c9458-a785-4a24-8cfd-45e627735301")
+		)
+		(pin "1"
+			(uuid "a16a3a0f-9a59-43d9-8dc0-a47332de5720")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 176.53 62.23 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0f209627-3dce-4eb8-9df6-2d0016e81f20")
+		(property "Reference" "R63"
+			(at 179.324 63.246 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 173.228 63.246 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 176.53 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 176.53 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c45100a4-3d4e-41d9-9e03-1eeb4e32990b")
+		)
+		(pin "1"
+			(uuid "3ae5a69a-5618-4b30-b4e9-849d19e75e42")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 134.62 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15cb3d87-6e0a-44f0-9533-636f21e063b9")
+		(property "Reference" "R61"
+			(at 131.318 35.814 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 137.922 35.814 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 134.62 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 134.62 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c89bd8a8-3975-4180-8e98-a04270533bf2")
+		)
+		(pin "1"
+			(uuid "9ed630d6-912a-40c1-a56a-d39c538cbac2")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 176.53 67.31 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1b382eca-cce6-461d-bc20-3e14877e3013")
+		(property "Reference" "R65"
+			(at 179.832 68.326 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 173.228 68.072 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 176.53 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 176.53 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "da9239ce-5efc-478d-a2d0-da2b9789b82c")
+		)
+		(pin "1"
+			(uuid "d599016b-3aef-4d1c-91bd-5c52c3048b8e")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fb6e541-1303-408f-ae77-d0aed24ba9f0")
+		(property "Reference" "R49"
+			(at 84.582 67.056 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 77.978 67.056 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b21bc530-113e-4b9d-9724-453c23b31666")
+		)
+		(pin "1"
+			(uuid "06376298-45b6-496e-90f7-592e4051da46")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 69.85 142.24 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "22dc6e71-de20-406d-b263-a7277f27328f")
+		(property "Reference" "SW4"
+			(at 69.85 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 69.85 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 69.85 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 69.85 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 69.85 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "06352bf4-1023-4299-95d5-4d0a8c722430")
+		)
+		(pin "3"
+			(uuid "ce3a3143-6dea-4e9b-98de-2655d5a74294")
+		)
+		(pin "1"
+			(uuid "332058fe-0119-4bb1-b228-a7cfd8ab5c53")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 177.8 34.29 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "31aeff5e-031d-4bb9-a4f7-271f45c4080a")
+		(property "Reference" "R68"
+			(at 181.102 35.306 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 174.498 35.306 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 177.8 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 177.8 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "57ad561a-881e-4aad-a31c-eb5eb128899c")
+		)
+		(pin "1"
+			(uuid "a6812e8d-1a80-4830-827d-38ef8e127a71")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "32e153c2-fab7-451f-ae0a-37a97eaf1ed2")
+		(property "Reference" "R40"
+			(at 34.798 65.024 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 41.402 65.278 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "51a78c58-4616-4a38-a8f1-e3fd64057a64")
+		)
+		(pin "1"
+			(uuid "4af69ceb-d5a6-4781-8d49-8215665f7d3a")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
+		(at 58.42 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3e8fd0e2-377a-4426-8325-e37c6025d774")
+		(property "Reference" "JA1"
+			(at 59.69 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Top_Bottom"
+			(at 59.69 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x12_P1.00mm_Vertical"
+			(at 58.42 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 58.42 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e14150e7-d30c-4b66-8e9e-f9ecdb0334ec")
+		)
+		(pin "11"
+			(uuid "3a817a90-f53b-4750-8146-e7a704b6b5c1")
+		)
+		(pin "7"
+			(uuid "a304a50f-48ce-493a-a2b0-075f4e7d7568")
+		)
+		(pin "8"
+			(uuid "5e0a5de4-6454-45d0-8840-4d76c660211d")
+		)
+		(pin "2"
+			(uuid "a625e89e-a987-479c-a410-8377dfb4a8ce")
+		)
+		(pin "3"
+			(uuid "c4bd3ea6-20e5-4afb-9b0d-8c0fde455765")
+		)
+		(pin "4"
+			(uuid "cc991002-9010-48b2-9411-6338f7be0685")
+		)
+		(pin "9"
+			(uuid "53582aa5-cd3f-40dc-8f52-5b9daf55a00c")
+		)
+		(pin "6"
+			(uuid "b1a1723c-ac12-406c-a1db-228dbe8e1e38")
+		)
+		(pin "12"
+			(uuid "5828e9b1-59f8-42b0-abf0-13209a331027")
+		)
+		(pin "10"
+			(uuid "d9989483-90ed-45c4-89e1-e68570afc1ae")
+		)
+		(pin "5"
+			(uuid "181bd344-caa7-4ab4-a7e7-d7c33aee03a7")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "JA1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 133.35 64.77 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3ebdbd9c-9931-4dd8-8965-2dfea550685d")
+		(property "Reference" "R56"
+			(at 130.048 63.754 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 136.652 64.008 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 133.35 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 133.35 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b6505da8-0fdf-48ed-bc58-a9d69172e491")
+		)
+		(pin "1"
+			(uuid "5e3b313b-3350-49ed-b00a-866dfe5adf68")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
+		(at 154.94 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4081e582-515d-41e1-b6b6-2fa0fe61a293")
+		(property "Reference" "JC1"
+			(at 156.21 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Top_Bottom"
+			(at 156.21 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x06_P2.00mm_Vertical"
+			(at 154.94 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 154.94 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ec0fc5f-3ac1-46c5-b080-4f95d9957ba1")
+		)
+		(pin "11"
+			(uuid "d1765dae-4f66-40c3-82a7-67e823ad06a6")
+		)
+		(pin "7"
+			(uuid "a486c3c3-9ada-4546-8009-d49a45fb1adf")
+		)
+		(pin "8"
+			(uuid "78f9e802-69a8-41e1-9cc5-d8262834c880")
+		)
+		(pin "2"
+			(uuid "9616e843-e120-4d7a-9b97-9d30226c4142")
+		)
+		(pin "3"
+			(uuid "1a004d68-bc45-4369-9a96-b6596238ba35")
+		)
+		(pin "4"
+			(uuid "e337a713-321f-42e1-93b6-ffc2c9925adb")
+		)
+		(pin "9"
+			(uuid "ab9ffa59-7f82-40e9-b023-0a4857881e4e")
+		)
+		(pin "6"
+			(uuid "66d57daf-5eec-4cd9-911e-734d2ed2f5cb")
+		)
+		(pin "12"
+			(uuid "0fa78f2f-7de2-492a-bc13-f0a57234bfb1")
+		)
+		(pin "10"
+			(uuid "ed537be2-6be0-47c9-aeab-73792c7431b8")
+		)
+		(pin "5"
+			(uuid "c60ab32f-ccee-4b83-bb0e-dfd7b98ff13c")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "JC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 133.35 62.23 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "512e9880-d160-4b9f-bb44-14711741652b")
+		(property "Reference" "R55"
+			(at 130.048 61.214 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 136.398 61.214 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 133.35 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 133.35 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7605d29a-2f52-4161-b694-0a8b8c747ed1")
+		)
+		(pin "1"
+			(uuid "9db1b18f-57f6-4d68-b029-4cc1cf415381")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 176.53 69.85 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "52bc9ecc-bfc7-44d0-98ef-5b575e9dfbe9")
+		(property "Reference" "R66"
+			(at 179.832 70.866 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 173.482 70.866 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 176.53 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 176.53 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9e4e4189-a885-4dc0-8067-2bbbb8d96961")
+		)
+		(pin "1"
+			(uuid "71674d82-564d-47fa-81fe-b9d41dd0cbfb")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 134.62 34.29 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "539a2a8d-3d5b-483d-9bc0-afdd80da5cf7")
+		(property "Reference" "R60"
+			(at 131.318 33.274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 137.922 33.528 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 134.62 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 134.62 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "57c62569-713d-46fc-b6c5-da7fca2cd21b")
+		)
+		(pin "1"
+			(uuid "0bf13373-7913-4427-ad8b-90dd033e02cf")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 173.99 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ed96e97-83b3-43d1-a5bf-63c97f41a440")
+		(property "Reference" "BTN3"
+			(at 173.99 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 173.99 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
+			(at 173.99 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 173.99 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "199cc9b6-31af-4694-8c3e-9621edc53051")
+		)
+		(pin "1"
+			(uuid "ac408e30-0124-4d20-89ed-70bc4cdb51ea")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "BTN3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
+		(at 153.67 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6511fa50-9f36-479f-a29c-f1f6432e8b66")
+		(property "Reference" "JA2"
+			(at 154.94 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Top_Bottom"
+			(at 154.94 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x06_P2.00mm_Vertical"
+			(at 153.67 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 153.67 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 153.67 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fae4955f-2393-4356-935f-8df4a54ef6df")
+		)
+		(pin "11"
+			(uuid "7de8dd1d-8753-4b42-bfe0-d2e6dbbcadd2")
+		)
+		(pin "7"
+			(uuid "527bd2ce-fe3b-40a7-8b46-ee61f90757a8")
+		)
+		(pin "8"
+			(uuid "be58f1ef-5ac6-472d-b889-c0fa7fe7f322")
+		)
+		(pin "2"
+			(uuid "2582f35b-bdaf-4b05-a0f7-f476f79e3031")
+		)
+		(pin "3"
+			(uuid "e4e9b557-536c-498b-8454-8713c80859b8")
+		)
+		(pin "4"
+			(uuid "8edde750-cda0-4efc-afd2-f1bbb71d6676")
+		)
+		(pin "9"
+			(uuid "c461b066-c636-490d-8d9a-60f1d8488fdd")
+		)
+		(pin "6"
+			(uuid "5c3c903a-f988-4033-a8c4-b5f77713264b")
+		)
+		(pin "12"
+			(uuid "6d027c9d-dbbd-438b-bd66-2fc31dc574eb")
+		)
+		(pin "10"
+			(uuid "217abc12-c970-41c2-97c0-80f97e46176f")
+		)
+		(pin "5"
+			(uuid "b201c63f-9e6f-4573-b9a5-b5ff11939c39")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "JA2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 173.99 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67110641-1fae-42e0-a8df-adaa1e7c9484")
+		(property "Reference" "BTN2"
+			(at 173.99 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 173.99 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
+			(at 173.99 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 173.99 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1c87c6d6-4df2-4065-bd0b-2b1e54ff3a5c")
+		)
+		(pin "1"
+			(uuid "c8f74eba-a7ec-49e6-9fed-c3baa7720498")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "BTN2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 82.55 130.81 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6aa36caa-98f1-47d6-915f-85ea15dda547")
+		(property "Reference" "R52"
+			(at 82.55 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 82.55 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 82.804 129.794 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 82.55 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 82.55 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f94403b3-3ea1-457c-8d95-a941962dafdd")
+		)
+		(pin "1"
+			(uuid "e195bde0-dcf0-4369-abe4-eba97ed0d11b")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 46.99 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e458234-de36-4638-bbe2-49b225690fbd")
+		(property "Reference" "#PWR0103"
+			(at 46.99 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 46.99 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 46.99 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "55b1c106-1f53-4b8c-989b-843abe0a4fa8")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 73.66 118.11 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f082d11-e719-4c35-882e-e3faeb8d36bc")
+		(property "Reference" "R43"
+			(at 73.66 111.76 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 73.66 114.3 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 73.914 117.094 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 73.66 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1d2467d5-bb8a-49f8-857a-56f8eb5d4af1")
+		)
+		(pin "1"
+			(uuid "90a2f51a-f5d2-454b-ab64-789c257caa70")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 177.8 31.75 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "838eac31-affe-4f69-b490-6625b06fd38a")
+		(property "Reference" "R67"
+			(at 180.594 32.766 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 174.498 32.766 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 177.8 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 177.8 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "04af6062-a507-47e7-85ce-a8bc647ca9eb")
+		)
+		(pin "1"
+			(uuid "f645f1ce-a10c-40d0-bf8f-fdeeafcd24b9")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 39.37 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "879338ee-61f7-4a8e-8617-50f2beb851e0")
+		(property "Reference" "R38"
+			(at 35.306 38.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 41.402 38.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "102a64fa-f37d-40f3-b773-a190fe150e1d")
+		)
+		(pin "1"
+			(uuid "0855f800-1b11-46b9-b0f0-b6f5594e17c6")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 34.29 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8799049c-22e3-4e16-bb28-74ade576fa67")
+		(property "Reference" "R45"
+			(at 84.582 35.306 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 77.978 35.306 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7666b991-5523-4dd3-869a-72c850bf178c")
+		)
+		(pin "1"
+			(uuid "99895145-e1ec-4bf6-94c4-5289e62e4caa")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 176.53 64.77 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "89b29f59-ed8f-423b-8061-6b3109bcaf7c")
+		(property "Reference" "R64"
+			(at 179.832 65.786 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 173.228 65.786 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 176.53 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 176.53 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e111f6fc-e457-4788-b0b1-861e98e28999")
+		)
+		(pin "1"
+			(uuid "dbc283ad-9683-46b8-b29c-221854e1dfa8")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8db1776e-b0c9-48e7-a66a-cd9e5ff7487d")
+		(property "Reference" "R39"
+			(at 34.798 62.484 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 41.148 62.484 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "90f7395f-e5fd-4ca7-99aa-668c64b89139")
+		)
+		(pin "1"
+			(uuid "772455e5-d98c-47f9-aaa3-c5a109a9922b")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 39.37 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e3ed024-90bb-4f83-99ea-12448f3937a5")
+		(property "Reference" "R47"
+			(at 84.582 40.386 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 78.232 40.386 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1a3a7b2e-dfb4-48af-9033-c23a49cdddbf")
+		)
+		(pin "1"
+			(uuid "13143913-9f6c-4a48-aae5-0645a2b439e3")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 71.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f9fe9f4-eff5-4b83-82d3-895258e1d6d8")
+		(property "Reference" "R42"
+			(at 35.306 70.104 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 41.402 70.104 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c67ac9cb-a3e2-4e0c-896b-e1704842a8b7")
+		)
+		(pin "1"
+			(uuid "5b4d4a70-95ca-45e1-9c5a-56a7b7697d2a")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 173.99 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91237c74-90a8-4977-add4-8e683c64dd8d")
+		(property "Reference" "BTN1"
+			(at 173.99 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 173.99 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
+			(at 173.99 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 173.99 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cc50b60d-dfcb-46a2-b76f-415200f9b3dd")
+		)
+		(pin "1"
+			(uuid "aab5160d-9a4c-424d-b538-73876b52523c")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "BTN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 173.99 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94c3aed4-7a5d-4119-8cc4-250e48f6ac87")
+		(property "Reference" "BTN5"
+			(at 173.99 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 173.99 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
+			(at 173.99 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 173.99 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9dff52e0-037c-4701-9131-d58d994da8f3")
+		)
+		(pin "1"
+			(uuid "20a45506-ca16-4bcc-b289-c8e61e2967d3")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "BTN5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 34.29 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9989b2db-28af-4c0d-9b87-ec3cc645d8b1")
+		(property "Reference" "R36"
+			(at 34.798 33.274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 41.402 33.528 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ccf0d7d1-97c0-4050-8574-718799bf6098")
+		)
+		(pin "1"
+			(uuid "2c227f9a-18d0-4b10-8359-3b22cb9250af")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 134.62 31.75 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2982a3d-fc72-4a97-b43a-ce9d234e8ed7")
+		(property "Reference" "R59"
+			(at 131.318 30.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 137.668 30.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 134.62 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 134.62 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ac042110-c86a-4975-8a69-8ba07ca194e7")
+		)
+		(pin "1"
+			(uuid "bfc8654f-939d-4c55-8e2b-d010318ae2bd")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 60.96 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a339941d-84b7-4cd9-b289-2870c81d9b7b")
+		(property "Reference" "#PWR0102"
+			(at 60.96 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 60.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 60.96 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f370d80d-8c39-4a23-8df6-aa9cbb5adb46")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Top_Bottom")
+		(at 58.42 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aa8d252b-ac0c-42de-9428-451c3b8dc009")
+		(property "Reference" "JB1"
+			(at 59.69 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Top_Bottom"
+			(at 59.69 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x06_P2.00mm_Vertical"
+			(at 58.42 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 58.42 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6ef51de7-6c00-417e-b4c9-4ab748dc2559")
+		)
+		(pin "11"
+			(uuid "32b0e4ec-0bfd-4889-9e9c-493da6b4cf24")
+		)
+		(pin "7"
+			(uuid "ca643f99-2472-4678-8add-fa2037c94c3b")
+		)
+		(pin "8"
+			(uuid "cc76442a-264a-4343-9c5a-268a24589f29")
+		)
+		(pin "2"
+			(uuid "7b3fc98f-0033-43e1-8eb3-928c924479b5")
+		)
+		(pin "3"
+			(uuid "7e3844eb-f9a2-4cb7-b9d2-0c94253ea189")
+		)
+		(pin "4"
+			(uuid "8ab4d730-77eb-4fd4-91c5-cdac04f6063f")
+		)
+		(pin "9"
+			(uuid "08e11016-34dd-4708-9969-641f32b1c021")
+		)
+		(pin "6"
+			(uuid "73549169-b2e7-4a66-b4ee-f3304ac1ffd6")
+		)
+		(pin "12"
+			(uuid "be16584a-8f4a-4461-b6b6-b02a38533804")
+		)
+		(pin "10"
+			(uuid "03c64875-0591-4699-abfc-41c6635c4b0a")
+		)
+		(pin "5"
+			(uuid "ab218df3-524e-49cb-9de3-fa3d8fe44bb0")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "JB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 134.62 39.37 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aab825f5-cd8a-4dea-9aa5-b52c96a3cb7c")
+		(property "Reference" "R62"
+			(at 131.826 38.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 137.922 38.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 134.62 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 134.62 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b2fea3bf-d3d2-4695-9051-b73302f8abeb")
+		)
+		(pin "1"
+			(uuid "9afb3ac0-b1e9-4fe0-bebc-3460259b687c")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 187.96 132.08 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac98bb14-adbc-4456-b2f8-17f641f83760")
+		(property "Reference" "R74"
+			(at 187.96 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 187.96 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 187.706 133.096 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 187.96 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "161de443-316f-4aaa-9b43-d116aaf7a07a")
+		)
+		(pin "2"
+			(uuid "6d0bb690-7a85-4bd0-a6c9-c66e243f0f17")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 133.35 69.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bcb5d77d-9578-48dc-9999-eb0e6e916a1a")
+		(property "Reference" "R58"
+			(at 130.556 68.834 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 136.652 68.834 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 133.35 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 133.35 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3fbb3d13-45e9-4715-bd9a-5aa78fa90706")
+		)
+		(pin "1"
+			(uuid "380c3e5c-1c47-4ba5-a14c-e1cde9a71ba1")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 177.8 39.37 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd02cd4c-c617-4e0e-bb9a-15540b4bffce")
+		(property "Reference" "R70"
+			(at 181.102 40.386 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 174.752 40.386 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 177.8 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 177.8 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0614e077-2835-4a3d-933a-62de827b12a8")
+		)
+		(pin "1"
+			(uuid "469612e3-fc2a-44a6-9728-eaa5b3e9b09f")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 63.5 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bdef5c2d-43df-473a-95df-8ffd8bc1e03f")
+		(property "Reference" "R48"
+			(at 84.074 64.516 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 77.978 64.516 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0a5026bc-1c0d-4a90-9991-24f58df6d996")
+		)
+		(pin "1"
+			(uuid "a57dfe5d-717b-4b2a-95c1-38d193647315")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 90.17 142.24 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c1e7c714-7e9f-4a05-aaee-148442420541")
+		(property "Reference" "R53"
+			(at 90.17 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 90.17 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 90.424 141.224 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 90.17 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 90.17 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7dd49293-9844-4ff5-b08a-a1732e75ab52")
+		)
+		(pin "1"
+			(uuid "63507f42-6615-46da-a53f-aa6bfe7957e2")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c774b464-d971-44f3-aadf-93e615305fbf")
+		(property "Reference" "R37"
+			(at 34.798 35.814 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 41.402 35.814 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "97933843-2ce4-470f-ab7c-5c92a0bc60e5")
+		)
+		(pin "1"
+			(uuid "b0dd4ee8-2056-47ec-989a-52026db2934c")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 31.75 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd3900cc-78bb-405a-b8e5-e15db7d2ae9a")
+		(property "Reference" "R44"
+			(at 84.074 32.766 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 77.978 32.766 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a5c10386-39b3-4e5b-b9a7-4593b110e4d7")
+		)
+		(pin "1"
+			(uuid "d413d667-6c98-42ac-b204-5adb036d0d37")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 71.12 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5f3ce4d-677a-47b1-85c9-89c68b0c5823")
+		(property "Reference" "R51"
+			(at 84.582 72.136 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 78.232 72.136 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2e7e8b02-bd0c-4ca6-b94f-51a1752f5fd4")
+		)
+		(pin "1"
+			(uuid "33bf2b89-82b9-490c-b92b-f99492cb1136")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 187.96 143.51 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6218df5-ae17-4fe6-b52e-8d8acc36be54")
+		(property "Reference" "R75"
+			(at 187.96 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 187.96 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 188.214 142.494 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 187.96 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d9948c34-d018-4b95-b5a6-2882dedb8419")
+		)
+		(pin "2"
+			(uuid "e10b380d-940c-44a8-89b4-ac584656bfac")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 101.6 154.94 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dce63381-5406-4d5d-a3fc-276bee2faf75")
+		(property "Reference" "R54"
+			(at 101.6 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 101.6 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 101.854 153.924 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 101.6 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5e66596d-d6c3-421f-b622-f858ed5c80db")
+		)
+		(pin "1"
+			(uuid "a624e4f8-156a-4879-b274-5f48fd1c9205")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 68.58 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dd1baff2-e174-401b-b19c-c26cb7ee2c76")
+		(property "Reference" "R41"
+			(at 34.798 67.564 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 41.402 67.564 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "294ef603-92e2-40cd-95dc-cb5ab4341eac")
+		)
+		(pin "1"
+			(uuid "61b36322-77ae-4324-aef2-231c005c5c94")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 81.28 68.58 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e28cc54f-da97-4ef5-802f-91974bd28be2")
+		(property "Reference" "R50"
+			(at 84.582 69.596 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 77.978 69.342 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 81.28 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 81.28 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "30a365ed-11c0-4868-81d9-4366b14ce36c")
+		)
+		(pin "1"
+			(uuid "61d43c36-15dc-4a24-a916-9c747deb9ec7")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 204.47 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e79676af-84b3-4194-b8d0-29fcee895f47")
+		(property "Reference" "R77"
+			(at 207.01 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 207.01 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 205.486 157.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 204.47 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4abd1342-05ce-4c36-912f-5f24f940431b")
+		)
+		(pin "2"
+			(uuid "a17a7ab3-d0bc-45f9-9df4-7b85c64f20f6")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 187.96 121.92 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eaba2b2e-82cb-48ee-9fb1-a06152b50625")
+		(property "Reference" "R73"
+			(at 187.96 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 187.96 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 188.214 120.904 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 187.96 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1026e82f-acb1-4985-8651-6c13deb2c986")
+		)
+		(pin "2"
+			(uuid "55015b95-5b08-46ae-b3f9-ade953db42d4")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 133.35 67.31 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ecfa7e7f-af72-4089-a86a-ebb26c01f6bb")
+		(property "Reference" "R57"
+			(at 130.048 66.294 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 136.652 66.294 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 133.35 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 133.35 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "298414c5-ad82-4ebe-b77c-c763ae34ad5b")
+		)
+		(pin "1"
+			(uuid "0531c38e-a2ce-4132-93f1-367cfa625a95")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 181.61 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0cd2bec-e2ec-4f6c-8736-a9ff0f230558")
+		(property "Reference" "R71"
+			(at 184.15 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 184.15 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 182.626 157.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 181.61 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 181.61 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "95cbcb45-4923-43d0-834f-9d228ad1f181")
+		)
+		(pin "2"
+			(uuid "3c8833c8-ccaf-4141-8695-06a0d73170ad")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 38.1 31.75 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1016640-bc1a-4f69-ac5c-73a61717810d")
+		(property "Reference" "R35"
+			(at 34.798 30.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 41.148 30.734 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 38.1 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 38.1 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "14e49c7e-615d-4468-9ec0-39d8817d9a30")
+		)
+		(pin "1"
+			(uuid "13e08cac-c6f2-4a54-b958-76036ed2d487")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 187.96 110.49 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f935e6e9-d223-4ba5-933b-e217b4145457")
+		(property "Reference" "R72"
+			(at 187.96 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 187.96 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 188.214 109.474 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 187.96 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "67ecb5d5-c0fa-4e45-97b8-581bed5b102f")
+		)
+		(pin "2"
+			(uuid "af16146e-83cf-48f2-b884-5bf29332445c")
+		)
+		(instances
+			(project "Xilinx-Eval-Board"
+				(path "/16c04495-6340-4654-9a2c-7b70028f960f/3b132437-ab07-4b71-b2d9-a01da2abce6f"
+					(reference "R72")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

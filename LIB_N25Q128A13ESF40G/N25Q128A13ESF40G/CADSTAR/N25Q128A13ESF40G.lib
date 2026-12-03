@@ -1,0 +1,18 @@
+.N25Q128A13ESF40G :1 ;NOR Flash SERIAL NOR SLC 32MX4 SOIC
+SOIC127P1032X265-16N
+*STM IC
+*NGS
+*PLB 1="HOLD#/DQ3" 2="VCC" 3="DNU_1" 4="DNU_2" 5="DNU_3" 6="DNU_4" 7="S#" 8="DQ1" 9="W#/VPP/DQ2" 10="VSS" 11="DNU_5" 12="DNU_6" 13="DNU_7" 14="DNU_8" 15="DQ0" 16="C"
+*MXP 16
+*DFN N25Q128A13ESF40G
+~!Manufacturer_Name (Micron)
+~!Manufacturer_Part_Number (N25Q128A13ESF40G)
+~!Mouser Part Number (340-182273)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Micron/N25Q128A13ESF40G?qs=taEdVNyAfdFcj%2FsvNOUANA%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_128mb_3v_65nm.pdf)
+~!Height (2.65mm)
+~!3D_Model (N25Q128A13ESF40G)
+N25Q128A13ESF40G
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 16.1!U 15.1!U 14.1!U 13.1!U 12.1!U 11.1!U 10.1!U 9.1!U 

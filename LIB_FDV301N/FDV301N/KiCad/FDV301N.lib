@@ -1,0 +1,36 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model FDV301N
+#/167254/2223954/2.50/3/2/MOSFET (N-Channel)
+DEF FDV301N Q 0 30 Y Y 1 F N
+F0 "Q" 450 150 50 H V L CNN
+F1 "FDV301N" 450 50 50 H V L CNN
+F2 "SOT96P237X111-3N" 450 -50 50 H I L CNN
+F3 "https://www.onsemi.com/pub/Collateral/FDV301N-D.PDF" 450 -150 50 H I L CNN
+F4 "RDS(ON) = 5  @ VGS= 2.7 V;  25 V, 0.22 A continuous, 0.5 A Peak. ; RDS(ON) = 4  @ VGS= 4.5 VGS(th) < 1.06; Gate-Source Zener for ESD ruggedness. >6kV Human Body Model; Replace multiple NPN digital transistors with one DMOS FET" 450 -250 50 H I L CNN "Description"
+F5 "1.11" 450 -350 50 H I L CNN "Height"
+F6 "onsemi" 450 -450 50 H I L CNN "Manufacturer_Name"
+F7 "FDV301N" 450 -550 50 H I L CNN "Manufacturer_Part_Number"
+F8 "512-FDV301N" 450 -650 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FDV301N?qs=HK%252BeIG1iaahv7gPT5tsFJQ%3D%3D" 450 -750 50 H I L CNN "Mouser Price/Stock"
+F10 "FDV301N" 450 -850 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/fdv301n/on-semiconductor.html?utm_currency=USD&region=europe" 450 -950 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 3 300 400 100 D 50 50 0 0 P
+X ~ 2 300 -200 100 U 50 50 0 0 P
+P 2 0 1 6 300 100 300 -100 N
+P 2 0 1 6 300 200 300 300 N
+P 3 0 1 6 100 0 200 0 200 200 N
+P 2 0 1 6 300 100 230 100 N
+P 2 0 1 6 300 200 230 200 N
+P 2 0 1 6 230 0 300 0 N
+P 2 0 1 6 230 220 230 180 N
+P 2 0 1 6 230 -20 230 20 N
+P 2 0 1 6 230 80 230 120 N
+C 250 100 150 0 1 10 N
+P 4 0 1 10 230 100 270 120 270 80 230 100 F
+ENDDRAW
+ENDDEF
+#
+#End Library

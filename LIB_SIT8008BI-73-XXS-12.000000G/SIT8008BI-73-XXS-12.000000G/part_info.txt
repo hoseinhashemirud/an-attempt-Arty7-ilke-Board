@@ -1,0 +1,9 @@
+Manufacturer=SiTime
+PartNumber=SIT8008BI-73-XXS-12.000000G
+PartCategory=Crystal or Oscillator
+PackageCategory=Other
+PinCount=4
+Version=1.2
+Released=2020-04-13 11:20:43
+Downloaded=2026-11-18 08:59:50
+3D=Y

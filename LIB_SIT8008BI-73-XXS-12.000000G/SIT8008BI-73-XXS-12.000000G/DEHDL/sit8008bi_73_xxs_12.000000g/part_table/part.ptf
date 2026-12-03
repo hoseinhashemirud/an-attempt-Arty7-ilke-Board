@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'SIT8008BI_73_XXS_12.000000G'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "SiTime", "SIT8008BI-73-XXS-12.000000G" (!) = "", "SIT8008BI73XXS12000000G", "Other", "788-8008BI73XXS120G", "https://www.mouser.co.uk/ProductDetail/SiTime/SIT8008BI-73-XXS-12000000G?qs=dMZC7um9hO%2FFidy35EfUvw%3D%3D", "SIT8008BI-73-XXS-12.000000G", "https://www.arrow.com/en/products/sit8008bi-73-xxs-12-000000g/sitime.html?utm_currency=USD&region=nac", "Oscillator MEMS 12MHz +/-50ppm (Stability) 15pF HCMOS/LVCMOS 55% 2.5V/3.3V Medical 4-Pin QFN SMD T/R", "https://www.sitime.com/datasheet/SiT8008", "0.8 mm"
+END_PART
+
+END.

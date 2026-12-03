@@ -1,0 +1,45 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "2344571/2223954/2.50/4/4/1"
+.Creator "SamacSys ECAD Model SIT8008BI-73-XXS-12.000000G"
+.Number "SIT8008BI-73-XXS-12.000000G"
+	..Name "SIT8008BI-73-XXS-12.000000G"
+		...Default
+	..Label "SIT8008BI-73-XXS-12.000000G"
+		...Default
+	..Desc "Oscillator MEMS 12MHz +/-50ppm (Stability) 15pF HCMOS/LVCMOS 55% 2.5V/3.3V Medical 4-Pin QFN SMD T/R"
+	..RefPrefix "Y"
+	..TopCell "SIT8008BI73XXS12000000G"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"SiTime",	"Text"
+	..Prop "Manufacturer_Part_Number",	"SIT8008BI-73-XXS-12.000000G",	"Text"
+	..Prop "Mouser Part Number",	"788-8008BI73XXS120G",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/SiTime/SIT8008BI-73-XXS-12000000G?qs=dMZC7um9hO%2FFidy35EfUvw%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"SIT8008BI-73-XXS-12.000000G",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/sit8008bi-73-xxs-12-000000g/sitime.html?utm_currency=USD&region=nac",	"Text"
+	..Prop "Description",	"Oscillator MEMS 12MHz +/-50ppm (Stability) 15pF HCMOS/LVCMOS 55% 2.5V/3.3V Medical 4-Pin QFN SMD T/R",	"Text"
+	..Prop "Datasheet Link",	"https://www.sitime.com/datasheet/SiT8008",	"Text"
+	..Prop "Height",	"0.8",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+	..Symbol	"SamacSys:SIT8008BI-73-XXS-12.000000G"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"OE/~ST~/NC"
+			....PinName	"GND"
+			....PinName	"OUT"
+			....PinName	"VDD"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"

@@ -1,0 +1,18 @@
+.N25Q128A13EF840F_TR :1 ;Micron
+SON127P800X600X85-9N-D
+*STM IC
+*NGS
+*PLB 1="S#" 2="DQ1" 3="W#/V PP/DQ2" 4="VSS" 5="DQ0" 6="C" 7="HOLD#/DQ3" 8="VCC" 9="EP"
+*MXP 9
+*DFN N25Q128A13EF840F_TR
+~!Manufacturer_Name (Micron)
+~!Manufacturer_Part_Number (N25Q128A13EF840F TR)
+~!Mouser Part Number (N/A)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Micron/N25Q128A13EF840F-TR?qs=Zz7%252BYVVL6bH48Zd2h6DgeQ%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://datasheet.datasheetarchive.com/originals/distributors/DKDS41/DSANUWW0026774.pdf)
+~!Height (0.85mm)
+~!3D_Model (N25Q128A13EF840F_TR)
+N25Q128A13EF840F_TR
+1.1!U 2.1!U 3.1!U 4.1!U 9.1!U 8.1!U 7.1!U 6.1!U 5.1!U 

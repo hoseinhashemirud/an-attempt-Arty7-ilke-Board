@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "SIT8008BI-73-XXS-12_000000G"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-04-13-11:20:43)
+    (mountForm default
+        (footprintRef "SIT8008BI73XXS12000000G")
+        (spec "System")
+    )
+)

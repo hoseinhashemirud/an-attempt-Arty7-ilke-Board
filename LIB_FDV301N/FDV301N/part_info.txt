@@ -1,0 +1,9 @@
+Manufacturer=onsemi
+PartNumber=FDV301N
+PartCategory=MOSFET (N-Channel)
+PackageCategory=SOT23 (3-Pin)
+PinCount=3
+Version=5.1
+Released=2015-05-24 21:47:42
+Downloaded=2026-11-10 11:56:57
+3D=Y

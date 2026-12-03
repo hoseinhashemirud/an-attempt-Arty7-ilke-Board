@@ -1,0 +1,163 @@
+{
+  "slug": "fdv301n-hxy",
+  "version": "0.1.0",
+  "type": "component",
+  "description": "HXY MOSFET MOSFETs, SOT-23. Pinout cross-checked by two models against the datasheet, KiCad symbol/footprint/3D.",
+  "tags": [
+    "component",
+    "transistors-thyristors",
+    "fdv301n-hxy",
+    "factory-2.0.0",
+    "extractor-text"
+  ],
+  "dependencies": {},
+  "hero": {
+    "type": "image",
+    "path": "docs/hero.png"
+  },
+  "files": [
+    "page.json",
+    "README.md",
+    "fdv301n-hxy.kicad_sym",
+    "fdv301n-hxy.kicad_mod",
+    "fdv301n-hxy.glb",
+    "fdv301n-hxy.step",
+    "fdv301n-hxy.lbr",
+    "docs/hero.png",
+    "docs/fdv301n-hxy-datasheet.pdf",
+    "viewers/symbol.html",
+    "viewers/footprint.html",
+    "fdv301n-hxy-hero.glb",
+    "fdv301n-hxy-hero.overlay.json",
+    "fdv301n-hxy-etched.glb"
+  ],
+  "component": {
+    "mpn": "FDV301N-HXY",
+    "manufacturer": "HXY MOSFET",
+    "package": "SOT-23",
+    "pin_count": 3,
+    "category": "Transistors/Thyristors",
+    "subcategory": "MOSFETs",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8758121843959959552",
+    "parts": {
+      "symbol": "fdv301n-hxy.kicad_sym",
+      "footprint": "fdv301n-hxy.kicad_mod",
+      "model_3d": "fdv301n-hxy-hero.glb",
+      "model_3d_plain": "fdv301n-hxy-etched.glb",
+      "model_3d_step": "fdv301n-hxy-etched.step",
+      "model_3d_step_plain": "fdv301n-hxy.step",
+      "lbr": "fdv301n-hxy.lbr"
+    },
+    "distributor_links": {
+      "lcsc": "C22366936"
+    },
+    "distributor_check": {
+      "checked_at": "2026-10-17T12:33:21Z",
+      "source": "Component Ocean /api/assign-pns",
+      "digikey": {
+        "pn": null,
+        "status": "quota"
+      },
+      "mouser": {
+        "pn": null,
+        "status": "quota"
+      }
+    },
+    "pins": [
+      {
+        "number": "1",
+        "name": "G",
+        "type": "input",
+        "description": "Gate; gate-source voltage limit is ±20V, ESD rated HBM ≥2000V, and the device is specified with VGS(th) of 0.8V min to 1.5V max at VDS=3V, ID=100µA."
+      },
+      {
+        "number": "2",
+        "name": "S",
+        "type": "passive",
+        "description": "Source terminal of the N-channel MOSFET, with drain-source voltage rating of 30V."
+      },
+      {
+        "number": "3",
+        "name": "D",
+        "type": "passive",
+        "description": "Drain terminal on the single-lead side of the package; VDS max 30V, continuous drain current 0.1A at TA=25℃ and 0.65A pulsed."
+      }
+    ],
+    "provenance": {
+      "extractor": "extract_pins 0.3",
+      "factory_chain": {
+        "factory": "2.0.0",
+        "extractor": "extract_pins 0.3",
+        "primary_model": "claude-sonnet-5-5",
+        "primary_mode": "text+vision",
+        "consensus_model": "claude-opus-5-5",
+        "consensus": "agreed",
+        "guards": "pin_guards 0.1: passed",
+        "guard_notes": [
+          "extractor flagged: The datasheet does not print pin numbers. The page 1 package drawing labels only D, G and S, and the",
+          "vision extraction: provenance cannot be text-verified; needs consensus"
+        ],
+        "pages_sent": 5,
+        "cost_usd": 0.1126,
+        "at": "2026-10-17T12:32:41"
+      },
+      "datasheet": {
+        "url": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8758121843959959552",
+        "pages": 5,
+        "sha256": "21d4589b279b3669",
+        "source_tier": "lcsc"
+      },
+      "cad": "KiCad official (CC-BY-SA 4.0)",
+      "pins": {
+        "total": 3,
+        "described": 3,
+        "cites_pages": true,
+        "refuses_to_fabricate": true
+      }
+    },
+    "viewers": {
+      "symbol": "viewers/symbol.html",
+      "footprint": "viewers/footprint.html"
+    },
+    "models_3d": [
+      {
+        "file": "fdv301n-hxy.step",
+        "role": "plain",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          2.5,
+          3.0,
+          1.2
+        ],
+        "zmin_mm": 0.0,
+        "centre_offset_mm": 0.0,
+        "footprint_binding": "identity",
+        "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+        "checked": "2026-10-17",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      },
+      {
+        "file": "fdv301n-hxy-etched.step",
+        "role": "eda",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          2.5,
+          3.0,
+          1.2
+        ],
+        "zmin_mm": 0.0,
+        "centre_offset_mm": 0.0,
+        "footprint_binding": "identity",
+        "sha256": "be32385defbd0f06bbbfa6170b16920c6b5df769c64c50bd61fee6c554c885c1",
+        "checked": "2026-10-17",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      }
+    ]
+  }
+}

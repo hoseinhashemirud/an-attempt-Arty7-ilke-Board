@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "N25Q128A13EF840F_TR"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-06-29-09:49:15)
+    (mountForm default
+        (footprintRef "SON127P800X600X85-9N-D")
+        (spec "System")
+    )
+)
